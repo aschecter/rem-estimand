@@ -1,0 +1,195 @@
+unit,K,rule,crosstab,kind,cell,cls,n_actors,stat,cell_est,class_est,extra
+pytorch/pytorch,2,drop,platform_bot x core,count,0|0,0,143,,,,
+pytorch/pytorch,2,drop,platform_bot x core,count,0|0,1,3,,,,
+pytorch/pytorch,2,drop,platform_bot x core,cell_vs_class,0|0,0,146,prior_edge,1.1502569764808581,1.1892514873999804,modal_share=0.979; actor_weighted_class_mean=1.1753
+pytorch/pytorch,2,drop,platform_bot x core,cell_vs_class,0|0,0,146,target_age,-2.8244254463719307,-2.3341698116227785,modal_share=0.979; actor_weighted_class_mean=-2.3648
+pytorch/pytorch,2,drop,platform_bot x core,count,0|1,0,89,,,,
+pytorch/pytorch,2,drop,platform_bot x core,count,0|1,1,3,,,,
+pytorch/pytorch,2,drop,platform_bot x core,cell_vs_class,0|1,0,92,prior_edge,0.5532380492665702,1.1892514873999804,modal_share=0.967; actor_weighted_class_mean=1.1671
+pytorch/pytorch,2,drop,platform_bot x core,cell_vs_class,0|1,0,92,target_age,-2.717480549481831,-2.3341698116227785,modal_share=0.967; actor_weighted_class_mean=-2.3828
+pytorch/pytorch,2,merge,login_bot,count,0,0,231,,,,
+pytorch/pytorch,2,merge,login_bot,count,0,1,4,,,,
+pytorch/pytorch,2,merge,login_bot,cell_vs_class,0,0,235,prior_edge,1.2407884635568451,1.1892514873999804,modal_share=0.983; actor_weighted_class_mean=1.1777
+pytorch/pytorch,2,merge,login_bot,cell_vs_class,0,0,235,target_age,-2.6921344454083598,-2.3341698116227785,modal_share=0.983; actor_weighted_class_mean=-2.3596
+pytorch/pytorch,3,drop,activity_tier x effort_high,count,3|1,0,0,,,,
+pytorch/pytorch,3,drop,activity_tier x effort_high,count,3|1,1,62,,,,
+pytorch/pytorch,3,drop,activity_tier x effort_high,count,3|1,2,1,,,,
+pytorch/pytorch,3,drop,activity_tier x effort_high,cell_vs_class,3|1,1,63,prior_edge,1.1909932298874446,1.230102921533476,modal_share=0.984; actor_weighted_class_mean=1.2223
+pytorch/pytorch,3,drop,activity_tier x effort_high,cell_vs_class,3|1,1,63,target_age,-2.7563415373508278,-2.347822680040478,modal_share=0.984; actor_weighted_class_mean=-2.3800
+pytorch/pytorch,3,drop,activity_tier x effort_high,count,2|0,0,1,,,,
+pytorch/pytorch,3,drop,activity_tier x effort_high,count,2|0,1,43,,,,
+pytorch/pytorch,3,drop,activity_tier x effort_high,count,2|0,2,1,,,,
+pytorch/pytorch,3,drop,activity_tier x effort_high,cell_vs_class,2|0,1,45,prior_edge,2.230679960665742,1.230102921533476,modal_share=0.956; actor_weighted_class_mean=1.1932
+pytorch/pytorch,3,drop,activity_tier x effort_high,cell_vs_class,2|0,1,45,target_age,-2.4504166675093524,-2.347822680040478,modal_share=0.956; actor_weighted_class_mean=-2.4261
+pytorch/pytorch,3,drop,activity_tier x effort_high,count,1|0,0,0,,,,
+pytorch/pytorch,3,drop,activity_tier x effort_high,count,1|0,1,43,,,,
+pytorch/pytorch,3,drop,activity_tier x effort_high,count,1|0,2,0,,,,
+pytorch/pytorch,3,drop,activity_tier x effort_high,cell_vs_class,1|0,1,43,prior_edge,10.514201098914478,1.230102921533476,modal_share=1.000; actor_weighted_class_mean=1.2301
+pytorch/pytorch,3,drop,activity_tier x effort_high,cell_vs_class,1|0,1,43,target_age,-1.9679363358785231,-2.347822680040478,modal_share=1.000; actor_weighted_class_mean=-2.3478
+pytorch/pytorch,3,drop,activity_tier x effort_high,count,2|1,0,0,,,,
+pytorch/pytorch,3,drop,activity_tier x effort_high,count,2|1,1,36,,,,
+pytorch/pytorch,3,drop,activity_tier x effort_high,count,2|1,2,0,,,,
+pytorch/pytorch,3,drop,activity_tier x effort_high,cell_vs_class,2|1,1,36,prior_edge,1.702037052157418,1.230102921533476,modal_share=1.000; actor_weighted_class_mean=1.2301
+pytorch/pytorch,3,drop,activity_tier x effort_high,cell_vs_class,2|1,1,36,target_age,-2.4797318077358788,-2.347822680040478,modal_share=1.000; actor_weighted_class_mean=-2.3478
+pytorch/pytorch,3,drop,activity_tier x effort_high,count,3|0,0,1,,,,
+pytorch/pytorch,3,drop,activity_tier x effort_high,count,3|0,1,24,,,,
+pytorch/pytorch,3,drop,activity_tier x effort_high,count,3|0,2,3,,,,
+pytorch/pytorch,3,drop,activity_tier x effort_high,cell_vs_class,3|0,1,28,prior_edge,0.38862822920880025,1.230102921533476,modal_share=0.857; actor_weighted_class_mean=1.1356
+pytorch/pytorch,3,drop,activity_tier x effort_high,cell_vs_class,3|0,1,28,target_age,-2.7890430719322374,-2.347822680040478,modal_share=0.857; actor_weighted_class_mean=-2.6185
+pytorch/pytorch,3,drop,activity_tier x effort_high,count,1|1,0,0,,,,
+pytorch/pytorch,3,drop,activity_tier x effort_high,count,1|1,1,26,,,,
+pytorch/pytorch,3,drop,activity_tier x effort_high,count,1|1,2,0,,,,
+pytorch/pytorch,3,drop,activity_tier x effort_high,cell_vs_class,1|1,1,26,prior_edge,1.9873672354533984,1.230102921533476,modal_share=1.000; actor_weighted_class_mean=1.2301
+pytorch/pytorch,3,drop,activity_tier x effort_high,cell_vs_class,1|1,1,26,target_age,-2.461521706112923,-2.347822680040478,modal_share=1.000; actor_weighted_class_mean=-2.3478
+pytorch/pytorch,3,merge,login_bot,count,0,0,1,,,,
+pytorch/pytorch,3,merge,login_bot,count,0,1,232,,,,
+pytorch/pytorch,3,merge,login_bot,count,0,2,2,,,,
+pytorch/pytorch,3,merge,login_bot,cell_vs_class,0,1,235,prior_edge,1.2407884635568451,1.230102921533476,modal_share=0.987; actor_weighted_class_mean=1.2209
+pytorch/pytorch,3,merge,login_bot,cell_vs_class,0,1,235,target_age,-2.6921344454083598,-2.347822680040478,modal_share=0.987; actor_weighted_class_mean=-2.3714
+home-assistant/core,3,drop,effort_high,count,1,0,171,,,,
+home-assistant/core,3,drop,effort_high,count,1,1,0,,,,
+home-assistant/core,3,drop,effort_high,count,1,2,5,,,,
+home-assistant/core,3,drop,effort_high,cell_vs_class,1,0,176,prior_edge,1.0927788666898703,1.0868247230020667,modal_share=0.972; actor_weighted_class_mean=1.0646
+home-assistant/core,3,drop,effort_high,cell_vs_class,1,0,176,target_age,-1.9808390708694266,-2.07804454052839,modal_share=0.972; actor_weighted_class_mean=-2.0074
+home-assistant/core,3,drop,effort_high,count,0,0,126,,,,
+home-assistant/core,3,drop,effort_high,count,0,1,1,,,,
+home-assistant/core,3,drop,effort_high,count,0,2,9,,,,
+home-assistant/core,3,drop,effort_high,cell_vs_class,0,0,136,prior_edge,0.19099782196690462,1.0868247230020667,modal_share=0.926; actor_weighted_class_mean=1.0152
+home-assistant/core,3,drop,effort_high,cell_vs_class,0,0,136,target_age,-1.2134364364236818,-2.07804454052839,modal_share=0.926; actor_weighted_class_mean=-1.9189
+home-assistant/core,3,merge,platform_bot,count,0,0,297,,,,
+home-assistant/core,3,merge,platform_bot,count,0,1,0,,,,
+home-assistant/core,3,merge,platform_bot,count,0,2,12,,,,
+home-assistant/core,3,merge,platform_bot,cell_vs_class,0,0,309,prior_edge,1.107856403802686,1.0868247230020667,modal_share=0.961; actor_weighted_class_mean=1.0564
+home-assistant/core,3,merge,platform_bot,cell_vs_class,0,0,309,target_age,-1.941647410770539,-2.07804454052839,modal_share=0.961; actor_weighted_class_mean=-1.9814
+home-assistant/core,4,drop,platform_bot x core,count,0|0,0,1,,,,
+home-assistant/core,4,drop,platform_bot x core,count,0|0,1,261,,,,
+home-assistant/core,4,drop,platform_bot x core,count,0|0,2,0,,,,
+home-assistant/core,4,drop,platform_bot x core,count,0|0,3,5,,,,
+home-assistant/core,4,drop,platform_bot x core,cell_vs_class,0|0,1,267,prior_edge,1.381607757576474,1.4979740057921769,modal_share=0.978; actor_weighted_class_mean=1.4800
+home-assistant/core,4,drop,platform_bot x core,cell_vs_class,0|0,1,267,target_age,-1.4697183036091828,-1.3759087326016655,modal_share=0.978; actor_weighted_class_mean=-1.3827
+home-assistant/core,4,drop,platform_bot x core,count,0|1,0,0,,,,
+home-assistant/core,4,drop,platform_bot x core,count,0|1,1,26,,,,
+home-assistant/core,4,drop,platform_bot x core,count,0|1,2,0,,,,
+home-assistant/core,4,drop,platform_bot x core,count,0|1,3,16,,,,
+home-assistant/core,4,drop,platform_bot x core,cell_vs_class,0|1,1,42,prior_edge,1.0115948824538359,1.4979740057921769,modal_share=0.619; actor_weighted_class_mean=1.2914
+home-assistant/core,4,drop,platform_bot x core,cell_vs_class,0|1,1,42,target_age,-2.2010084850752127,-1.3759087326016655,modal_share=0.619; actor_weighted_class_mean=-1.7308
+home-assistant/core,4,merge(=drop),platform_bot x core,count,0|0,0,1,,,,
+home-assistant/core,4,merge(=drop),platform_bot x core,count,0|0,1,261,,,,
+home-assistant/core,4,merge(=drop),platform_bot x core,count,0|0,2,0,,,,
+home-assistant/core,4,merge(=drop),platform_bot x core,count,0|0,3,5,,,,
+home-assistant/core,4,merge(=drop),platform_bot x core,cell_vs_class,0|0,1,267,prior_edge,1.381607757576474,1.4979740057921769,modal_share=0.978; actor_weighted_class_mean=1.4800
+home-assistant/core,4,merge(=drop),platform_bot x core,cell_vs_class,0|0,1,267,target_age,-1.4697183036091828,-1.3759087326016655,modal_share=0.978; actor_weighted_class_mean=-1.3827
+home-assistant/core,4,merge(=drop),platform_bot x core,count,0|1,0,0,,,,
+home-assistant/core,4,merge(=drop),platform_bot x core,count,0|1,1,26,,,,
+home-assistant/core,4,merge(=drop),platform_bot x core,count,0|1,2,0,,,,
+home-assistant/core,4,merge(=drop),platform_bot x core,count,0|1,3,16,,,,
+home-assistant/core,4,merge(=drop),platform_bot x core,cell_vs_class,0|1,1,42,prior_edge,1.0115948824538359,1.4979740057921769,modal_share=0.619; actor_weighted_class_mean=1.2914
+home-assistant/core,4,merge(=drop),platform_bot x core,cell_vs_class,0|1,1,42,target_age,-2.2010084850752127,-1.3759087326016655,modal_share=0.619; actor_weighted_class_mean=-1.7308
+rust-lang/rust,2,drop,core,count,0,0,2,,,,
+rust-lang/rust,2,drop,core,count,0,1,133,,,,
+rust-lang/rust,2,drop,core,cell_vs_class,0,1,135,prior_edge,1.2243306914379546,1.169329641813958,modal_share=0.985; actor_weighted_class_mean=1.1593
+rust-lang/rust,2,drop,core,cell_vs_class,0,1,135,target_age,-2.124187999536134,-1.8256457947976352,modal_share=0.985; actor_weighted_class_mean=-1.8469
+rust-lang/rust,2,drop,core,count,1,0,11,,,,
+rust-lang/rust,2,drop,core,count,1,1,66,,,,
+rust-lang/rust,2,drop,core,cell_vs_class,1,1,77,prior_edge,0.610715513722386,1.169329641813958,modal_share=0.857; actor_weighted_class_mean=1.0726
+rust-lang/rust,2,drop,core,cell_vs_class,1,1,77,target_age,-2.477781984221796,-1.8256457947976352,modal_share=0.857; actor_weighted_class_mean=-2.0310
+rust-lang/rust,2,merge,login_bot,count,0,0,11,,,,
+rust-lang/rust,2,merge,login_bot,count,0,1,197,,,,
+rust-lang/rust,2,merge,login_bot,cell_vs_class,0,1,208,prior_edge,0.9625036662161112,1.169329641813958,modal_share=0.947; actor_weighted_class_mean=1.1335
+rust-lang/rust,2,merge,login_bot,cell_vs_class,0,1,208,target_age,-2.2555238664698374,-1.8256457947976352,modal_share=0.947; actor_weighted_class_mean=-1.9017
+rust-lang/rust,3,drop,core,count,0,0,1,,,,
+rust-lang/rust,3,drop,core,count,0,1,89,,,,
+rust-lang/rust,3,drop,core,count,0,2,45,,,,
+rust-lang/rust,3,drop,core,cell_vs_class,0,1,135,prior_edge,1.2243306914379546,2.024165821405265,modal_share=0.659; actor_weighted_class_mean=1.7016
+rust-lang/rust,3,drop,core,cell_vs_class,0,1,135,target_age,-2.124187999536134,-1.059170070789097,modal_share=0.659; actor_weighted_class_mean=-1.5253
+rust-lang/rust,3,drop,core,count,1,0,5,,,,
+rust-lang/rust,3,drop,core,count,1,1,31,,,,
+rust-lang/rust,3,drop,core,count,1,2,41,,,,
+rust-lang/rust,3,drop,core,cell_vs_class,1,2,77,prior_edge,0.610715513722386,1.0935888883501494,modal_share=0.532; actor_weighted_class_mean=1.4202
+rust-lang/rust,3,drop,core,cell_vs_class,1,2,77,target_age,-2.477781984221796,-2.4084564570501192,modal_share=0.532; actor_weighted_class_mean=-1.9210
+rust-lang/rust,3,merge,login_bot x core,count,0|0,0,1,,,,
+rust-lang/rust,3,merge,login_bot x core,count,0|0,1,88,,,,
+rust-lang/rust,3,merge,login_bot x core,count,0|0,2,45,,,,
+rust-lang/rust,3,merge,login_bot x core,cell_vs_class,0|0,1,134,prior_edge,1.1610220744714541,2.024165821405265,modal_share=0.657; actor_weighted_class_mean=1.6992
+rust-lang/rust,3,merge,login_bot x core,cell_vs_class,0|0,1,134,target_age,-2.223331494244668,-1.059170070789097,modal_share=0.657; actor_weighted_class_mean=-1.5288
+rust-lang/rust,3,merge,login_bot x core,count,0|1,0,3,,,,
+rust-lang/rust,3,merge,login_bot x core,count,0|1,1,31,,,,
+rust-lang/rust,3,merge,login_bot x core,count,0|1,2,40,,,,
+rust-lang/rust,3,merge,login_bot x core,cell_vs_class,0|1,2,74,prior_edge,0.9014041140879447,1.0935888883501494,modal_share=0.541; actor_weighted_class_mean=1.4534
+rust-lang/rust,3,merge,login_bot x core,cell_vs_class,0|1,2,74,target_age,-2.2679557011317764,-2.4084564570501192,modal_share=0.541; actor_weighted_class_mean=-1.8780
+rust-lang/rust,4,drop,core,count,0,0,72,,,,
+rust-lang/rust,4,drop,core,count,0,1,61,,,,
+rust-lang/rust,4,drop,core,count,0,2,1,,,,
+rust-lang/rust,4,drop,core,count,0,3,1,,,,
+rust-lang/rust,4,drop,core,cell_vs_class,0,0,135,prior_edge,1.2243306914379546,2.0167281809811057,modal_share=0.533; actor_weighted_class_mean=1.5846
+rust-lang/rust,4,drop,core,cell_vs_class,0,0,135,target_age,-2.124187999536134,-0.8954629933587375,modal_share=0.533; actor_weighted_class_mean=-1.5071
+rust-lang/rust,4,drop,core,count,1,0,23,,,,
+rust-lang/rust,4,drop,core,count,1,1,44,,,,
+rust-lang/rust,4,drop,core,count,1,2,8,,,,
+rust-lang/rust,4,drop,core,count,1,3,2,,,,
+rust-lang/rust,4,drop,core,cell_vs_class,1,1,77,prior_edge,0.610715513722386,1.1088309847157076,modal_share=0.571; actor_weighted_class_mean=1.3330
+rust-lang/rust,4,drop,core,cell_vs_class,1,1,77,target_age,-2.477781984221796,-2.171431924322278,modal_share=0.571; actor_weighted_class_mean=-1.9354
+rust-lang/rust,4,merge,login_bot x core,count,0|0,0,71,,,,
+rust-lang/rust,4,merge,login_bot x core,count,0|0,1,61,,,,
+rust-lang/rust,4,merge,login_bot x core,count,0|0,2,1,,,,
+rust-lang/rust,4,merge,login_bot x core,count,0|0,3,1,,,,
+rust-lang/rust,4,merge,login_bot x core,cell_vs_class,0|0,0,134,prior_edge,1.1610220744714541,2.0167281809811057,modal_share=0.530; actor_weighted_class_mean=1.5814
+rust-lang/rust,4,merge,login_bot x core,cell_vs_class,0|0,0,134,target_age,-2.223331494244668,-0.8954629933587375,modal_share=0.530; actor_weighted_class_mean=-1.5117
+rust-lang/rust,4,merge,login_bot x core,count,0|1,0,23,,,,
+rust-lang/rust,4,merge,login_bot x core,count,0|1,1,43,,,,
+rust-lang/rust,4,merge,login_bot x core,count,0|1,2,7,,,,
+rust-lang/rust,4,merge,login_bot x core,count,0|1,3,1,,,,
+rust-lang/rust,4,merge,login_bot x core,cell_vs_class,0|1,1,74,prior_edge,0.9014041140879447,1.1088309847157076,modal_share=0.581; actor_weighted_class_mean=1.3575
+rust-lang/rust,4,merge,login_bot x core,cell_vs_class,0|1,1,74,target_age,-2.2679557011317764,-2.171431924322278,modal_share=0.581; actor_weighted_class_mean=-1.8963
+all,2,drop,login_bot,count,0,0,30,,,,
+all,2,drop,login_bot,count,0,1,751,,,,
+all,2,drop,login_bot,cell_vs_class,0,1,781,prior_edge,1.1118251461449997,1.0401512336957137,modal_share=0.962; actor_weighted_class_mean=1.0203
+all,2,drop,login_bot,cell_vs_class,0,1,781,target_age,-2.1700446099383814,-1.7079550835109767,modal_share=0.962; actor_weighted_class_mean=-1.7797
+all,2,drop,login_bot,count,1,0,9,,,,
+all,2,drop,login_bot,count,1,1,7,,,,
+all,2,drop,login_bot,cell_vs_class,1,0,16,prior_edge,0.27562045810218777,0.5221249156170615,modal_share=0.562; actor_weighted_class_mean=0.7488
+all,2,drop,login_bot,cell_vs_class,1,0,16,target_age,-2.0059932204844815,-3.5769107478972977,modal_share=0.562; actor_weighted_class_mean=-2.7592
+all,2,merge(=drop),login_bot,count,0,0,30,,,,
+all,2,merge(=drop),login_bot,count,0,1,751,,,,
+all,2,merge(=drop),login_bot,cell_vs_class,0,1,781,prior_edge,1.1118251461449997,1.0401512336957137,modal_share=0.962; actor_weighted_class_mean=1.0203
+all,2,merge(=drop),login_bot,cell_vs_class,0,1,781,target_age,-2.1700446099383814,-1.7079550835109767,modal_share=0.962; actor_weighted_class_mean=-1.7797
+all,2,merge(=drop),login_bot,count,1,0,9,,,,
+all,2,merge(=drop),login_bot,count,1,1,7,,,,
+all,2,merge(=drop),login_bot,cell_vs_class,1,0,16,prior_edge,0.27562045810218777,0.5221249156170615,modal_share=0.562; actor_weighted_class_mean=0.7488
+all,2,merge(=drop),login_bot,cell_vs_class,1,0,16,target_age,-2.0059932204844815,-3.5769107478972977,modal_share=0.562; actor_weighted_class_mean=-2.7592
+all,4,drop,login_bot x core,count,0|0,0,2,,,,
+all,4,drop,login_bot x core,count,0|0,1,5,,,,
+all,4,drop,login_bot x core,count,0|0,2,88,,,,
+all,4,drop,login_bot x core,count,0|0,3,464,,,,
+all,4,drop,login_bot x core,cell_vs_class,0|0,3,559,prior_edge,1.3606030299440113,1.949595142881139,modal_share=0.830; actor_weighted_class_mean=1.7859
+all,4,drop,login_bot x core,cell_vs_class,0|0,3,559,target_age,-2.078767526237511,-1.5325950606347283,modal_share=0.830; actor_weighted_class_mean=-1.6794
+all,4,drop,login_bot x core,count,0|1,0,3,,,,
+all,4,drop,login_bot x core,count,0|1,1,5,,,,
+all,4,drop,login_bot x core,count,0|1,2,73,,,,
+all,4,drop,login_bot x core,count,0|1,3,141,,,,
+all,4,drop,login_bot x core,cell_vs_class,0|1,3,222,prior_edge,1.0064213531635529,1.949595142881139,modal_share=0.635; actor_weighted_class_mean=1.5925
+all,4,drop,login_bot x core,cell_vs_class,0|1,3,222,target_age,-2.2219469336210467,-1.5325950606347283,modal_share=0.635; actor_weighted_class_mean=-1.8375
+all,4,drop,login_bot x core,count,1|0,0,2,,,,
+all,4,drop,login_bot x core,count,1|0,1,5,,,,
+all,4,drop,login_bot x core,count,1|0,2,0,,,,
+all,4,drop,login_bot x core,count,1|0,3,4,,,,
+all,4,drop,login_bot x core,cell_vs_class,1|0,1,11,prior_edge,0.37973538190763784,0.470899073420305,modal_share=0.455; actor_weighted_class_mean=0.9956
+all,4,drop,login_bot x core,cell_vs_class,1|0,1,11,target_age,-1.675733945829021,-3.568097542255148,modal_share=0.455; actor_weighted_class_mean=-2.1728
+all,4,merge(=drop),login_bot x core,count,0|0,0,2,,,,
+all,4,merge(=drop),login_bot x core,count,0|0,1,5,,,,
+all,4,merge(=drop),login_bot x core,count,0|0,2,88,,,,
+all,4,merge(=drop),login_bot x core,count,0|0,3,464,,,,
+all,4,merge(=drop),login_bot x core,cell_vs_class,0|0,3,559,prior_edge,1.3606030299440113,1.949595142881139,modal_share=0.830; actor_weighted_class_mean=1.7859
+all,4,merge(=drop),login_bot x core,cell_vs_class,0|0,3,559,target_age,-2.078767526237511,-1.5325950606347283,modal_share=0.830; actor_weighted_class_mean=-1.6794
+all,4,merge(=drop),login_bot x core,count,0|1,0,3,,,,
+all,4,merge(=drop),login_bot x core,count,0|1,1,5,,,,
+all,4,merge(=drop),login_bot x core,count,0|1,2,73,,,,
+all,4,merge(=drop),login_bot x core,count,0|1,3,141,,,,
+all,4,merge(=drop),login_bot x core,cell_vs_class,0|1,3,222,prior_edge,1.0064213531635529,1.949595142881139,modal_share=0.635; actor_weighted_class_mean=1.5925
+all,4,merge(=drop),login_bot x core,cell_vs_class,0|1,3,222,target_age,-2.2219469336210467,-1.5325950606347283,modal_share=0.635; actor_weighted_class_mean=-1.8375
+all,4,merge(=drop),login_bot x core,count,1|0,0,2,,,,
+all,4,merge(=drop),login_bot x core,count,1|0,1,5,,,,
+all,4,merge(=drop),login_bot x core,count,1|0,2,0,,,,
+all,4,merge(=drop),login_bot x core,count,1|0,3,4,,,,
+all,4,merge(=drop),login_bot x core,cell_vs_class,1|0,1,11,prior_edge,0.37973538190763784,0.470899073420305,modal_share=0.455; actor_weighted_class_mean=0.9956
+all,4,merge(=drop),login_bot x core,cell_vs_class,1|0,1,11,target_age,-1.675733945829021,-3.568097542255148,modal_share=0.455; actor_weighted_class_mean=-2.1728

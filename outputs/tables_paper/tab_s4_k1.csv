@@ -1,0 +1,13 @@
+world,family,"cumulative slope, one class: truth","cumulative slope, one class: bias","cumulative slope, one class: MC SD","recent slope, one class: truth","recent slope, one class: bias","recent slope, one class: MC SD","opposing classes, K=2, margin 0.1","opposing classes, K=3, margin 0.1","opposing classes, K=4, margin 0.1","opposing classes, K=2, margin 0.05","opposing classes, K=3, margin 0.05","opposing classes, K=4, margin 0.05",K chosen by BIC (replications of 100)
+W0: equal rates,naive mixture,0.0,-0.2266332627504117,0.0320846722605894,0.0,-0.0026998352899692,0.0128603699604998,1.0,1.0,1.0,1.0,1.0,1.0,4 (100)
+W0: equal rates,"intensity, no frailty",0.0,0.0002536032467685,0.0042609002742039,0.0,-0.0010974855778191,0.0098793948031769,0.0,0.0,0.0,0.0,0.0,0.0,1 (100)
+W0: equal rates,intensity with frailty,0.0,0.0002385278782483,0.0042637529706555,0.0,-0.0022277474470074,0.0099016106505244,0.0,0.0,0.0,0.0,0.0,0.0,1 (100)
+W1: three rate classes,naive mixture,0.0,0.9662326743461448,0.0117570463213798,0.0,0.0181364730334559,0.0127145829001553,1.0,1.0,1.0,1.0,1.0,1.0,4 (100)
+W1: three rate classes,"intensity, no frailty",0.0,0.1019820153014707,0.0079882964160031,0.0,0.8863231674197435,0.0151827442299734,0.0,0.0,0.0,0.0,0.0,0.02,3 (100)
+W1: three rate classes,intensity with frailty,0.0,0.0001741108909378,0.005368624124817,0.0,0.0211810796297869,0.010849281319435,0.0,0.0,0.0,0.0,0.0,0.02,3 (100)
+W2: real activity skew,naive mixture,0.0,0.9911363158328764,0.0220315995283184,0.0,0.0117125719605445,0.0220576327358301,0.0,1.0,1.0,0.0,1.0,1.0,4 (100)
+W2: real activity skew,"intensity, no frailty",0.0,-0.02838014258669,0.00113248867854,0.0,1.0390222604484634,0.0012713331474158,0.0,0.0,0.0,1.0,0.74,0.73,4 (100)
+W2: real activity skew,intensity with frailty,0.0,-0.0009575619449085,0.0041157273299456,0.0,0.0128526213331142,0.012222529634651,0.0,0.0,0.0,0.0,0.0,0.0,"4 (70), 3 (30)"
+W3: real skew plus common recent-activity response,naive mixture,0.0,0.4729014978974282,0.0145573041692589,0.5,0.053787349839889,0.014736273392284,1.0,1.0,1.0,1.0,1.0,1.0,4 (100)
+W3: real skew plus common recent-activity response,"intensity, no frailty",0.0,-0.031162642909249,0.0017787478672973,0.5,0.5480263142897539,0.0018257987495361,0.0,0.0,0.0,0.76,0.53,0.13,4 (100)
+W3: real skew plus common recent-activity response,intensity with frailty,0.0,-0.0004555003571308,0.0040088883899825,0.5,0.012552405552213,0.01008300388647,0.0,0.0,0.0,0.0,0.0,0.01,"3 (95), 2 (5)"

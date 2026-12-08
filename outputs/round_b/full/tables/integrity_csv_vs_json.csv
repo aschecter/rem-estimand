@@ -1,0 +1,7 @@
+file,rows_csv,rows_json,duplicate_keys_csv,duplicate_keys_json,in_json_not_csv,in_csv_not_json,values_differing,max_abs_diff,identical
+collected/gh/est.csv,3606,3606,0,0,0,0,0,0.0,True
+collected/gh/boot.csv,280103,280103,0,0,0,0,0,0.0,True
+collected/gh/pieces.csv,8105,8105,0,0,0,0,0,0.0,True
+collected/gh/status.csv,245,245,0,0,0,0,0,0.0,True
+collected/gh/main_detail.json,25,25,0,0,0,0,0,0.0,True
+collected/gh/errors.csv,0,0,0,0,0,0,0,0.0,True

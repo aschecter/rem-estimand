@@ -1,0 +1,23 @@
+check,result,detail,source
+raw task files: exactly the 125 expected names,PASS,125 files; extra []; missing [],ormc_out/*.json
+"each task id 0-124 appears once, in sim_confirm.tasks() order",PASS,"task ids unique 125, ordered True",JSON field task
+JSON cell_index/rep agree with file name,PASS,,"JSON fields cell_index, rep"
+no task written in CONFIRM_QUICK mode,PASS,,JSON field quick; status.csv quick
+fit seed = replication,PASS,,JSON field fit_seed
+"every expected piece succeeded, no unexpected pieces",PASS,"425/425 piece fits ok; (piece, attempt it succeeded on): count {('B_logn_w', 1): 125, ('C_logn_z', 1): 125, ('C_rs', 1): 125, ('D_logn_long', 1): 50}",JSON fits/attempts; tables/integrity_attempts.csv
+"fit settings: B, C pieces default ({}); D {max_iter 120, par_tol 1e-5, use_obj_stop False}",PASS,,JSON fits[piece].settings (not collected into est.csv)
+status/run counts,PASS,JSON 'runs' values: {1: 125} (a resumed already-complete task returns before incrementing runs; see the sacct section for the pilot tasks),JSON field runs
+"collected status.csv equals a rebuild from the raw JSONs (every row, exact strings)",PASS,"125 data rows collected, 125 rebuilt, 0 differing rows",ormc_collected/status.csv
+"collected est.csv equals a rebuild from the raw JSONs (every row, exact strings)",PASS,"8175 data rows collected, 8175 rebuilt, 0 differing rows",ormc_collected/est.csv
+"collected worlds.csv equals a rebuild from the raw JSONs (every row, exact strings)",PASS,"5500 data rows collected, 5500 rebuilt, 0 differing rows",ormc_collected/worlds.csv
+"collected errors.csv equals a rebuild from the raw JSONs (every row, exact strings)",PASS,"0 data rows collected, 0 rebuilt, 0 differing rows",ormc_collected/errors.csv
+"status.csv: 125 rows, all complete, nothing failed",PASS,status counts {'complete': 125},"status.csv status, failed"
+"problems.txt says 125/125 complete, ALL COMPLETE",PASS,"confirm: 125/125 complete, 0 partial, 0 exhausted, 0 missing, 0 unreadable | unconverged fits by piece {'D_logn_long': 50} (D_logn_long is expected to be unconverged: it runs to the 120-iteration cap unless par_tol 1e-5 is met) | ALL COMPLETE",problems.txt
+"world seed = sim_run.world_seed(ci, r) = 1000003*(ci+1)+r for A, Z and lineup, all 125",PASS,125/125,"worlds.csv key seed (A, Z); JSON lineup.world_seed"
+world A y hash = lineup y hash (both computed in this run),PASS,125/125,worlds.csv key y_hash world A; JSON lineup.y_hash
+z-world y hash equals world A's exactly when r2 = 0 (cell 4) and differs otherwise,PASS,cell 4 equal 25/25; other cells equal 0/100,"worlds.csv key y_hash, worlds A and Z"
+n_actors 553 and n_events 85975 in every world,PASS,,"worlds.csv keys n_actors, n_events"
+true E2 of world A = round A truth.csv E2 (round A stores 5 decimals),PASS,"max |difference| over 125 x 6 = 1.89e-15; also world Z: 2.22e-15. NOTE: weak check. The generator centres both moderator and noise, so true E2 = (1, 0.5, 0, 0.2, -1, 0.2) in every S2 world whatever the seed",worlds.csv key true_E2 world A; round A truth.csv key E2
+round A random_slope_logn E2 present for every cell x rep (piece A),PASS,125/125,round A est.csv estimator random_slope_logn key E2
+cell 6 rep 0: seed 7000021 and y hash 316312719 as printed in diagnosis_logn.txt section 0,PASS,"here seed 7000021, y hash 316312719",worlds.csv seed/y_hash world A c6 r0; outputs/sim_full/diagnosis_logn.txt
+fits on c6 r0 / c3 r0 reproduce diagnosis_logn.txt values (3 decimals),PASS,max |diff| after rounding 0.0000 over 8 vectors,tables/integrity_diagnosis_repro.csv

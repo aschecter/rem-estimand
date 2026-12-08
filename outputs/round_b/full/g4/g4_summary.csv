@@ -1,0 +1,194 @@
+run,unit,fit,stat,estimate,lo95,hi95,n_resamples
+nobots_boot,pytorch/pytorch,pooled_E1,prior_edge,1.2407884642181122,1.1122568462139975,1.387988396873395,200
+nobots_boot,pytorch/pytorch,pooled_E1,popularity,-1.1481691798800022,-1.3858379315868075,-0.8802042682102925,200
+nobots_boot,pytorch/pytorch,pooled_E1,popularity_sq,0.2795031719207065,0.17881242998675795,0.373983454910378,200
+nobots_boot,pytorch/pytorch,pooled_E1,four_cycle,1.0900098149792545,0.8727750371165648,1.3344869385225016,200
+nobots_boot,pytorch/pytorch,pooled_E1,target_age,-2.6921344483682197,-2.8344977764363875,-2.559552896056293,200
+nobots_boot,pytorch/pytorch,pooled_E1,response,0.21065298396571766,0.15240084529713252,0.26693256187149833,200
+nobots_boot,pytorch/pytorch,pooled_E1,is_pr,-1.8293894583986232,-2.1418361246563253,-1.6116123756159848,200
+nobots_boot,pytorch/pytorch,pooled_E1,own_target,0.8611646282376085,0.5318867227508454,1.1916319894752538,200
+nobots_boot,pytorch/pytorch,pooled_E5,prior_edge,1.2538500186927517,1.13518208260932,1.3896819239832898,200
+nobots_boot,pytorch/pytorch,pooled_E5,popularity,-0.03102067223464257,-0.5832911076947038,0.49860319208344445,200
+nobots_boot,pytorch/pytorch,pooled_E5,popularity_sq,0.2843415459536614,0.18964066875347874,0.3825839973121432,200
+nobots_boot,pytorch/pytorch,pooled_E5,four_cycle,1.1220324116098463,0.8968933364486856,1.369674082394571,200
+nobots_boot,pytorch/pytorch,pooled_E5,target_age,-2.6820818415716987,-2.8259918812086258,-2.5530529497426144,200
+nobots_boot,pytorch/pytorch,pooled_E5,response,0.22857923282768328,0.16610502737609484,0.2916495537871382,200
+nobots_boot,pytorch/pytorch,pooled_E5,is_pr,-1.8470605380125238,-2.175545004759573,-1.632491599494384,200
+nobots_boot,pytorch/pytorch,pooled_E5,own_target,0.7583755637265791,0.4730178403055285,1.1323583022165031,200
+nobots_boot,pytorch/pytorch,pooled_E5,out_in,-1.347807507603882,-1.9467219290399345,-0.8274760467557452,200
+nobots_boot,home-assistant/core,pooled_E1,prior_edge,1.1079067989397893,1.0176223411638574,1.3351609497753325,200
+nobots_boot,home-assistant/core,pooled_E1,popularity,-0.3699188378545208,-0.485251992133856,-0.26878698756608693,200
+nobots_boot,home-assistant/core,pooled_E1,popularity_sq,0.2002635024898022,0.1488727175048612,0.2495045081840957,200
+nobots_boot,home-assistant/core,pooled_E1,four_cycle,0.39514208503122356,0.29718565248104295,0.48544325533765753,200
+nobots_boot,home-assistant/core,pooled_E1,target_age,-1.9415422568687397,-2.1723770435501653,-1.6223921333899096,200
+nobots_boot,home-assistant/core,pooled_E1,response,0.491085287562416,0.36483184115902273,0.7684694527266368,200
+nobots_boot,home-assistant/core,pooled_E1,is_pr,-1.5411294559387478,-1.9775516852027848,-1.1388293229043729,200
+nobots_boot,home-assistant/core,pooled_E1,own_target,0.18858780509050765,-0.10761788504581095,0.8288029784407546,200
+nobots_boot,home-assistant/core,pooled_E5,prior_edge,1.1254243432497835,1.0243668445407628,1.3499256365441685,200
+nobots_boot,home-assistant/core,pooled_E5,popularity,0.4228638475435604,0.10891204213580563,0.8347612705232916,200
+nobots_boot,home-assistant/core,pooled_E5,popularity_sq,0.1925966465028085,0.14594609922510274,0.23218816010623333,200
+nobots_boot,home-assistant/core,pooled_E5,four_cycle,0.42072815072493885,0.3161298980314867,0.5142456448621382,200
+nobots_boot,home-assistant/core,pooled_E5,target_age,-1.9322876425605098,-2.165528084109985,-1.6146894788106598,200
+nobots_boot,home-assistant/core,pooled_E5,response,0.5217789514249598,0.3918053035339584,0.7907445924048145,200
+nobots_boot,home-assistant/core,pooled_E5,is_pr,-1.5443633756816897,-1.9948187250496128,-1.1311382196637116,200
+nobots_boot,home-assistant/core,pooled_E5,own_target,0.05743279637359017,-0.2389855314396323,0.7083368655871742,200
+nobots_boot,home-assistant/core,pooled_E5,out_in,-0.9857824572695135,-1.712074788979159,-0.5955555452905882,200
+nobots_boot,scikit-learn/scikit-learn,pooled_E1,prior_edge,0.6842425298524345,0.5751460367326772,0.8543601288521493,200
+nobots_boot,scikit-learn/scikit-learn,pooled_E1,popularity,0.015151857636912099,-0.1773242807473293,0.40784935193560706,200
+nobots_boot,scikit-learn/scikit-learn,pooled_E1,popularity_sq,0.0621868452635798,-0.09034683511642658,0.13329129503333373,200
+nobots_boot,scikit-learn/scikit-learn,pooled_E1,four_cycle,-0.16806380085282926,-0.3754388412959688,0.13859267633691688,200
+nobots_boot,scikit-learn/scikit-learn,pooled_E1,target_age,-1.5704425456394961,-1.9768667874074501,-1.3174044020983997,200
+nobots_boot,scikit-learn/scikit-learn,pooled_E1,response,0.11224920351947365,0.04013703663071625,0.2416538679363674,200
+nobots_boot,scikit-learn/scikit-learn,pooled_E1,is_pr,-0.07222407155127851,-0.8839349113046918,0.39299449820183846,200
+nobots_boot,scikit-learn/scikit-learn,pooled_E1,own_target,0.5798878384384167,0.3045030644587481,0.9390611136283665,200
+nobots_boot,scikit-learn/scikit-learn,pooled_E5,prior_edge,0.7046905120967419,0.5919770784082796,0.8679069522681127,200
+nobots_boot,scikit-learn/scikit-learn,pooled_E5,popularity,1.471967937042811,0.28265086532145817,2.775827429267876,200
+nobots_boot,scikit-learn/scikit-learn,pooled_E5,popularity_sq,0.05488245257413668,-0.11888968908321174,0.1273335157806574,200
+nobots_boot,scikit-learn/scikit-learn,pooled_E5,four_cycle,-0.14863620574249098,-0.35268684403938494,0.14737988874144217,200
+nobots_boot,scikit-learn/scikit-learn,pooled_E5,target_age,-1.5710658900053012,-1.9761164459316105,-1.3222513694782227,200
+nobots_boot,scikit-learn/scikit-learn,pooled_E5,response,0.12110203101530259,0.043380618701427204,0.24807742882012496,200
+nobots_boot,scikit-learn/scikit-learn,pooled_E5,is_pr,-0.07022976298299628,-0.885092179617941,0.3849327294035568,200
+nobots_boot,scikit-learn/scikit-learn,pooled_E5,own_target,0.4977720803385881,0.24392876763446686,0.8980084194635,200
+nobots_boot,scikit-learn/scikit-learn,pooled_E5,out_in,-1.4867650266427999,-2.5724350125157955,-0.20434633863386578,200
+nobots_boot,rust-lang/rust,pooled_E1,prior_edge,1.1207000098217395,1.0519471970111984,1.2302280883245615,200
+nobots_boot,rust-lang/rust,pooled_E1,popularity,-0.44246297420803415,-0.6610600472824932,-0.23167999098448414,200
+nobots_boot,rust-lang/rust,pooled_E1,popularity_sq,0.16920483288148805,0.08592944216177469,0.25470496125048336,200
+nobots_boot,rust-lang/rust,pooled_E1,four_cycle,0.2347786117716224,0.11927206584309062,0.38002599734744125,200
+nobots_boot,rust-lang/rust,pooled_E1,target_age,-2.162587350767448,-2.3461509810204184,-1.9640940328532202,200
+nobots_boot,rust-lang/rust,pooled_E1,response,0.14779056479756,0.09976934799692772,0.19965393846982518,200
+nobots_boot,rust-lang/rust,pooled_E1,is_pr,-0.18751248512394122,-0.4102965290975203,0.03066622307927643,200
+nobots_boot,rust-lang/rust,pooled_E1,own_target,0.4641749505109969,0.21209609159348042,0.8517044688383875,200
+nobots_boot,rust-lang/rust,pooled_E5,prior_edge,1.1327918427883397,1.0614785524593562,1.2360038984098618,200
+nobots_boot,rust-lang/rust,pooled_E5,popularity,0.5170469625001263,0.03064589351290377,0.887421272145785,200
+nobots_boot,rust-lang/rust,pooled_E5,popularity_sq,0.17398349285351275,0.0914686798625664,0.25503986236006787,200
+nobots_boot,rust-lang/rust,pooled_E5,four_cycle,0.276367580433395,0.15782959732791815,0.42223333701903254,200
+nobots_boot,rust-lang/rust,pooled_E5,target_age,-2.158275509265985,-2.33284837441127,-1.9669861812981255,200
+nobots_boot,rust-lang/rust,pooled_E5,response,0.16136878320749148,0.11975409171054859,0.21136579459797553,200
+nobots_boot,rust-lang/rust,pooled_E5,is_pr,-0.20872157096813124,-0.43608252362053374,0.009679838689821849,200
+nobots_boot,rust-lang/rust,pooled_E5,own_target,0.38533730444439496,0.1227621405567977,0.78521315708362,200
+nobots_boot,rust-lang/rust,pooled_E5,out_in,-1.1956126862941587,-1.7153361137581995,-0.6270776543022271,200
+nobots_boot,all,pooled_E1,prior_edge,1.155344810349253,1.0846261203847516,1.2656748527368142,200
+nobots_boot,all,pooled_E1,popularity,-0.31287411568517914,-0.4468279445516536,-0.18747180695707036,200
+nobots_boot,all,pooled_E1,popularity_sq,0.08932823768615017,0.03842876818448505,0.14076356927223194,200
+nobots_boot,all,pooled_E1,four_cycle,0.38102832448839524,0.2930313474245556,0.520917460220452,200
+nobots_boot,all,pooled_E1,target_age,-2.1371801199535763,-2.2863347818524273,-1.9812634961794164,200
+nobots_boot,all,pooled_E1,response,0.19817508997180536,0.14894745599543663,0.2511274062329087,200
+nobots_boot,all,pooled_E1,is_pr,-0.9804719844574286,-1.2096238528841088,-0.696998440957136,200
+nobots_boot,all,pooled_E1,own_target,0.5235775660843343,0.3178335980532519,0.8433640216658213,200
+nobots_boot,all,pooled_E5,prior_edge,1.1745067735026753,1.1044022316908402,1.2790987676852712,200
+nobots_boot,all,pooled_E5,popularity,0.7399423950121119,0.5078625210751246,1.0468079761941669,200
+nobots_boot,all,pooled_E5,popularity_sq,0.09430143889201581,0.05414373305828829,0.15254178240947677,200
+nobots_boot,all,pooled_E5,four_cycle,0.4194984628573826,0.3290160928306789,0.5663048691299739,200
+nobots_boot,all,pooled_E5,target_age,-2.135767369078366,-2.2800749174650523,-1.98184270582429,200
+nobots_boot,all,pooled_E5,response,0.21443325909819536,0.17054278412329094,0.26258864448871755,200
+nobots_boot,all,pooled_E5,is_pr,-0.9939034303353609,-1.2248059969028242,-0.7192384076960072,200
+nobots_boot,all,pooled_E5,own_target,0.4122261893022062,0.21528982473981037,0.7405674287380686,200
+nobots_boot,all,pooled_E5,out_in,-1.2890242465430608,-1.7884626640936445,-0.9405386443354794,200
+rust_any_bot_ext,rust-lang/rust,any_bot_ext=0 (206 actors),prior_edge,1.1207000094359014,1.047269435235168,1.244826684671312,200
+rust_any_bot_ext,rust-lang/rust,any_bot_ext=0 (206 actors),popularity,-0.4424629723523124,-0.6945353322997286,-0.20885658665321144,200
+rust_any_bot_ext,rust-lang/rust,any_bot_ext=0 (206 actors),popularity_sq,0.16920483225693428,0.06395936828529554,0.26429442809957865,200
+rust_any_bot_ext,rust-lang/rust,any_bot_ext=0 (206 actors),four_cycle,0.23477861053442448,0.11671812997203197,0.3799160665774645,200
+rust_any_bot_ext,rust-lang/rust,any_bot_ext=0 (206 actors),target_age,-2.1625873495389816,-2.3773465251228467,-1.9561262392888168,200
+rust_any_bot_ext,rust-lang/rust,any_bot_ext=0 (206 actors),response,0.14779056487709474,0.10380473977617359,0.19734413425691186,200
+rust_any_bot_ext,rust-lang/rust,any_bot_ext=0 (206 actors),is_pr,-0.18751248375197005,-0.44554091530399215,0.10100981789735382,200
+rust_any_bot_ext,rust-lang/rust,any_bot_ext=0 (206 actors),own_target,0.46417494946971327,0.22212857732169292,0.8312776559235611,200
+rust_any_bot_ext,rust-lang/rust,any_bot_ext=1 (6 actors),prior_edge,0.30366598985921317,0.041821830477838245,0.919577970947003,198
+rust_any_bot_ext,rust-lang/rust,any_bot_ext=1 (6 actors),popularity,0.24930168521992646,-0.8364108249509723,2.210812556136255,198
+rust_any_bot_ext,rust-lang/rust,any_bot_ext=1 (6 actors),popularity_sq,0.3681864164407388,-0.1023603176154176,0.7303944674362113,198
+rust_any_bot_ext,rust-lang/rust,any_bot_ext=1 (6 actors),four_cycle,-0.3835820876918107,-1.080189879907038,0.23212133919004135,198
+rust_any_bot_ext,rust-lang/rust,any_bot_ext=1 (6 actors),target_age,-2.752277956122634,-3.730931433230439,-2.197987797546774,198
+rust_any_bot_ext,rust-lang/rust,any_bot_ext=1 (6 actors),response,-0.09412249546884696,-0.22531884580854455,0.09921181311328733,198
+rust_any_bot_ext,rust-lang/rust,any_bot_ext=1 (6 actors),is_pr,3.3128033076829064,1.0899014710660575,18.026226108041804,198
+rust_any_bot_ext,rust-lang/rust,any_bot_ext=1 (6 actors),own_target,-0.3645772691609586,-2.0657854124151487,0.20391610197462257,126
+rust_any_bot_ext,rust-lang/rust,"login_bot=0 (frozen, for comparison)",prior_edge,0.9625036662161112,,,0
+rust_any_bot_ext,rust-lang/rust,"login_bot=0 (frozen, for comparison)",popularity,-0.36120409044657464,,,0
+rust_any_bot_ext,rust-lang/rust,"login_bot=0 (frozen, for comparison)",popularity_sq,0.1780408171874399,,,0
+rust_any_bot_ext,rust-lang/rust,"login_bot=0 (frozen, for comparison)",four_cycle,0.16116666694371254,,,0
+rust_any_bot_ext,rust-lang/rust,"login_bot=0 (frozen, for comparison)",target_age,-2.2555238664698374,,,0
+rust_any_bot_ext,rust-lang/rust,"login_bot=0 (frozen, for comparison)",response,0.09557390823053027,,,0
+rust_any_bot_ext,rust-lang/rust,"login_bot=0 (frozen, for comparison)",is_pr,0.08415753276585292,,,0
+rust_any_bot_ext,rust-lang/rust,"login_bot=0 (frozen, for comparison)",own_target,0.878309274220235,,,0
+e5w_posthoc,pytorch/pytorch,"interacted, w pooled",prior_edge,1.8464584089204732,1.7778329366458143,1.915083881195132,naive SE
+e5w_posthoc,pytorch/pytorch,"interacted, w pooled",popularity,-1.2526270100969326,-1.3679339184718844,-1.1373201017219807,naive SE
+e5w_posthoc,pytorch/pytorch,"interacted, w pooled",popularity_sq,0.20914340239843748,0.16515584878184755,0.25313095601502744,naive SE
+e5w_posthoc,pytorch/pytorch,"interacted, w pooled",four_cycle,0.9059251576669126,0.8160220643203684,0.9958282510134568,naive SE
+e5w_posthoc,pytorch/pytorch,"interacted, w pooled",target_age,-2.088805193201485,-2.1500490117130346,-2.027561374689935,naive SE
+e5w_posthoc,pytorch/pytorch,"interacted, w pooled",response,0.34956262573235236,0.3000996093518239,0.39902564211288083,naive SE
+e5w_posthoc,pytorch/pytorch,"interacted, w pooled",is_pr,0.07086651414073038,-0.002737188102223412,0.14447021638368418,naive SE
+e5w_posthoc,pytorch/pytorch,"interacted, w pooled",own_target,1.005791975527746,0.8784427784880772,1.1331411725674148,naive SE
+e5w_posthoc,pytorch/pytorch,"interacted, w pooled",prior_edge_x_w,-0.3955837895794341,-0.41714305858500167,-0.3740245205738665,naive SE
+e5w_posthoc,pytorch/pytorch,"interacted, w pooled",popularity_x_w,0.1862435513728507,0.13338260013045022,0.23910450261525118,naive SE
+e5w_posthoc,pytorch/pytorch,"interacted, w pooled",popularity_sq_x_w,0.07061731814457177,0.05243774576079677,0.08879689052834677,naive SE
+e5w_posthoc,pytorch/pytorch,"interacted, w pooled",four_cycle_x_w,-0.17133509139495406,-0.21152913020490796,-0.13114105258500017,naive SE
+e5w_posthoc,pytorch/pytorch,"interacted, w pooled",target_age_x_w,-0.3359023748639739,-0.36382782600416425,-0.30797692372378355,naive SE
+e5w_posthoc,pytorch/pytorch,"interacted, w pooled",response_x_w,-0.10689891958386999,-0.12360840406166049,-0.09018943510607949,naive SE
+e5w_posthoc,home-assistant/core,"interacted, w pooled",prior_edge,2.336632127762336,2.245856143901315,2.427408111623357,naive SE
+e5w_posthoc,home-assistant/core,"interacted, w pooled",popularity,-0.5028897707205271,-0.585877087854876,-0.4199024535861781,naive SE
+e5w_posthoc,home-assistant/core,"interacted, w pooled",popularity_sq,0.11656166623117588,0.0703967471289739,0.16272658533337786,naive SE
+e5w_posthoc,home-assistant/core,"interacted, w pooled",four_cycle,0.4154258461903665,0.34604792618810576,0.4848037661926272,naive SE
+e5w_posthoc,home-assistant/core,"interacted, w pooled",target_age,-1.3337316450151082,-1.3920102229119555,-1.275453067118261,naive SE
+e5w_posthoc,home-assistant/core,"interacted, w pooled",response,1.4462782842613306,1.3320842856615682,1.560472282861093,naive SE
+e5w_posthoc,home-assistant/core,"interacted, w pooled",is_pr,-0.9297569435245701,-0.9860506568210899,-0.8734632302280502,naive SE
+e5w_posthoc,home-assistant/core,"interacted, w pooled",own_target,-0.33524692688223884,-0.4430980269084331,-0.2273958268560446,naive SE
+e5w_posthoc,home-assistant/core,"interacted, w pooled",prior_edge_x_w,-0.4696116073546614,-0.494328041714969,-0.44489517299435377,naive SE
+e5w_posthoc,home-assistant/core,"interacted, w pooled",popularity_x_w,0.07302762794449516,0.04798155113325354,0.09807370475573679,naive SE
+e5w_posthoc,home-assistant/core,"interacted, w pooled",popularity_sq_x_w,0.03761998187074431,0.02464885792137205,0.05059110582011656,naive SE
+e5w_posthoc,home-assistant/core,"interacted, w pooled",four_cycle_x_w,-0.09893148783255407,-0.11890453369272332,-0.07895844197238482,naive SE
+e5w_posthoc,home-assistant/core,"interacted, w pooled",target_age_x_w,-0.0949026810521034,-0.11220319587040566,-0.07760216623380113,naive SE
+e5w_posthoc,home-assistant/core,"interacted, w pooled",response_x_w,-0.3422567408629182,-0.37214116254275525,-0.3123723191830811,naive SE
+e5w_posthoc,scikit-learn/scikit-learn,"interacted, w pooled",prior_edge,0.8889302669438904,0.762942502528766,1.014918031359015,naive SE
+e5w_posthoc,scikit-learn/scikit-learn,"interacted, w pooled",popularity,0.13976461753377958,-0.26534709349075747,0.5448763285583166,naive SE
+e5w_posthoc,scikit-learn/scikit-learn,"interacted, w pooled",popularity_sq,0.0164300768899042,-0.09782416065003816,0.13068431442984657,naive SE
+e5w_posthoc,scikit-learn/scikit-learn,"interacted, w pooled",four_cycle,0.015011984388441887,-0.2870499276081857,0.31707389638506944,naive SE
+e5w_posthoc,scikit-learn/scikit-learn,"interacted, w pooled",target_age,-1.5419350222583441,-1.6899263349333615,-1.3939437095833267,naive SE
+e5w_posthoc,scikit-learn/scikit-learn,"interacted, w pooled",response,0.49283460359341,0.36278827081056564,0.6228809363762544,naive SE
+e5w_posthoc,scikit-learn/scikit-learn,"interacted, w pooled",is_pr,0.13598267820515877,-0.013924008183078596,0.28588936459339614,naive SE
+e5w_posthoc,scikit-learn/scikit-learn,"interacted, w pooled",own_target,0.4660229519010948,0.21875637240514317,0.7132895313970464,naive SE
+e5w_posthoc,scikit-learn/scikit-learn,"interacted, w pooled",prior_edge_x_w,-0.1398342987477249,-0.22092090088083177,-0.05874769661461805,naive SE
+e5w_posthoc,scikit-learn/scikit-learn,"interacted, w pooled",popularity_x_w,-0.15234866186421275,-0.43719207415027195,0.13249475042184644,naive SE
+e5w_posthoc,scikit-learn/scikit-learn,"interacted, w pooled",popularity_sq_x_w,0.07128031811214074,-0.010066592722058343,0.15262722894633982,naive SE
+e5w_posthoc,scikit-learn/scikit-learn,"interacted, w pooled",four_cycle_x_w,-0.22635098090761227,-0.43457791518130207,-0.018124046633922475,naive SE
+e5w_posthoc,scikit-learn/scikit-learn,"interacted, w pooled",target_age_x_w,-0.13115925749646246,-0.23515174862024998,-0.027166766372674928,naive SE
+e5w_posthoc,scikit-learn/scikit-learn,"interacted, w pooled",response_x_w,-0.328238954164778,-0.41504895184783275,-0.24142895648172324,naive SE
+e5w_posthoc,rust-lang/rust,"interacted, w pooled",prior_edge,1.8282763460247116,1.7583724654309087,1.8981802266185144,naive SE
+e5w_posthoc,rust-lang/rust,"interacted, w pooled",popularity,-0.29760909912791017,-0.4198644128755622,-0.17535378538025811,naive SE
+e5w_posthoc,rust-lang/rust,"interacted, w pooled",popularity_sq,0.006350746481504387,-0.04301148054174331,0.055712973504752086,naive SE
+e5w_posthoc,rust-lang/rust,"interacted, w pooled",four_cycle,-0.08520890255441904,-0.1843130974337503,0.013895292324912212,naive SE
+e5w_posthoc,rust-lang/rust,"interacted, w pooled",target_age,-1.6887396414998908,-1.7474424150177257,-1.6300368679820558,naive SE
+e5w_posthoc,rust-lang/rust,"interacted, w pooled",response,0.22385145669739126,0.17687318130394097,0.27082973209084155,naive SE
+e5w_posthoc,rust-lang/rust,"interacted, w pooled",is_pr,0.739746595868124,0.6651376982269597,0.8143554935092883,naive SE
+e5w_posthoc,rust-lang/rust,"interacted, w pooled",own_target,0.44312704532038155,0.3120062088837947,0.5742478817569684,naive SE
+e5w_posthoc,rust-lang/rust,"interacted, w pooled",prior_edge_x_w,-0.4013259027577207,-0.42382813411983866,-0.3788236713956027,naive SE
+e5w_posthoc,rust-lang/rust,"interacted, w pooled",popularity_x_w,0.03609784765165178,-0.020747894184454753,0.0929435894877583,naive SE
+e5w_posthoc,rust-lang/rust,"interacted, w pooled",popularity_sq_x_w,0.11949548942481979,0.09855812484525225,0.14043285400438732,naive SE
+e5w_posthoc,rust-lang/rust,"interacted, w pooled",four_cycle_x_w,0.03287342308662008,-0.009397148495726086,0.07514399466896624,naive SE
+e5w_posthoc,rust-lang/rust,"interacted, w pooled",target_age_x_w,-0.3568220494362741,-0.3837093322734113,-0.3299347665991369,naive SE
+e5w_posthoc,rust-lang/rust,"interacted, w pooled",response_x_w,-0.09205507453894506,-0.1085486623480904,-0.07556148672979972,naive SE
+e5w_posthoc,all,"interacted, w pooled",prior_edge,1.9133513232031223,1.8761708685130902,1.9505317778931544,naive SE
+e5w_posthoc,all,"interacted, w pooled",popularity,-0.3393966604056697,-0.3893418428212343,-0.28945147799010507,naive SE
+e5w_posthoc,all,"interacted, w pooled",popularity_sq,-0.05796456401617228,-0.07991210718727987,-0.036017020845064696,naive SE
+e5w_posthoc,all,"interacted, w pooled",four_cycle,0.2992229013235216,0.2573139807596956,0.3411318218873476,naive SE
+e5w_posthoc,all,"interacted, w pooled",target_age,-1.5779695719338207,-1.6064938821494152,-1.5494452617182262,naive SE
+e5w_posthoc,all,"interacted, w pooled",response,0.3223475856116116,0.2931501026705751,0.35154506855264805,naive SE
+e5w_posthoc,all,"interacted, w pooled",is_pr,-0.0014653324063530276,-0.03560343209128394,0.03267276727857789,naive SE
+e5w_posthoc,all,"interacted, w pooled",own_target,0.3765348669250303,0.3123517648537054,0.4407179689963552,naive SE
+e5w_posthoc,all,"interacted, w pooled",prior_edge_x_w,-0.39137501697235105,-0.4025285218709295,-0.3802215120737726,naive SE
+e5w_posthoc,all,"interacted, w pooled",popularity_x_w,0.14253690750797288,0.12307136843614448,0.16200244657980128,naive SE
+e5w_posthoc,all,"interacted, w pooled",popularity_sq_x_w,0.08047198807916625,0.0725702031369781,0.08837377302135441,naive SE
+e5w_posthoc,all,"interacted, w pooled",four_cycle_x_w,-0.12303004136974917,-0.13898050163511877,-0.10707958110437957,naive SE
+e5w_posthoc,all,"interacted, w pooled",target_age_x_w,-0.2483995171242386,-0.25972513151386745,-0.2370739027346098,naive SE
+e5w_posthoc,all,"interacted, w pooled",response_x_w,-0.1121004748673275,-0.12144143103063403,-0.10275951870402096,naive SE
+e5w_posthoc,all,"interacted, w within",prior_edge,1.8693281491802662,1.8325970365461606,1.906059261814372,naive SE
+e5w_posthoc,all,"interacted, w within",popularity,-0.47153069101160583,-0.5230913899724289,-0.4199699920507827,naive SE
+e5w_posthoc,all,"interacted, w within",popularity_sq,-0.003846856778453205,-0.025756301544079586,0.018062587987173178,naive SE
+e5w_posthoc,all,"interacted, w within",four_cycle,0.3780792354594223,0.33598691266708464,0.42017155825175995,naive SE
+e5w_posthoc,all,"interacted, w within",target_age,-1.8265969256991021,-1.8564832843361492,-1.7967105670620551,naive SE
+e5w_posthoc,all,"interacted, w within",response,0.26818802520082347,0.2405944714238408,0.29578157897780616,naive SE
+e5w_posthoc,all,"interacted, w within",is_pr,0.04787259302468221,0.014372462584475401,0.08137272346488902,naive SE
+e5w_posthoc,all,"interacted, w within",own_target,0.4629160205717708,0.400170618439307,0.5256614227042345,naive SE
+e5w_posthoc,all,"interacted, w within",prior_edge_x_w,-0.38094646923828096,-0.3920839866845018,-0.36980895179206014,naive SE
+e5w_posthoc,all,"interacted, w within",popularity_x_w,0.218367843298918,0.20103667061686992,0.2356990159809661,naive SE
+e5w_posthoc,all,"interacted, w within",popularity_sq_x_w,0.04444288454836215,0.03718644643021144,0.05169932266651286,naive SE
+e5w_posthoc,all,"interacted, w within",four_cycle_x_w,-0.15915609509466158,-0.17339516859031426,-0.1449170215990089,naive SE
+e5w_posthoc,all,"interacted, w within",target_age_x_w,-0.12285813698798655,-0.13386935885454698,-0.1118469151214261,naive SE
+e5w_posthoc,all,"interacted, w within",response_x_w,-0.10501007650466833,-0.11411401042398622,-0.09590614258535043,naive SE

@@ -1,0 +1,43 @@
+estimator,cell_index,cell,reps,n_boot_min,n_boot_max,n_failed
+capped,1,S2 sd=0.5 r2=0.0,50,100,100,0
+capped,2,S2 sd=0.5 r2=0.5,50,100,100,0
+capped,3,S2 sd=0.5 r2=0.9,50,100,100,0
+capped,4,S2 sd=1.0 r2=0.0,50,100,100,0
+capped,5,S2 sd=1.0 r2=0.5,50,100,100,0
+capped,6,S2 sd=1.0 r2=0.9,50,100,100,0
+capped,7,S3 rho=0.0,50,100,100,0
+capped,8,S3 rho=0.5,50,100,100,0
+capped,9,S3 rho=0.9,50,100,100,0
+interacted,1,S2 sd=0.5 r2=0.0,50,100,100,0
+interacted,2,S2 sd=0.5 r2=0.5,50,100,100,0
+interacted,3,S2 sd=0.5 r2=0.9,50,100,100,0
+interacted,4,S2 sd=1.0 r2=0.0,50,100,100,0
+interacted,5,S2 sd=1.0 r2=0.5,50,100,100,0
+interacted,6,S2 sd=1.0 r2=0.9,50,100,100,0
+interacted,7,S3 rho=0.0,50,100,100,0
+interacted,8,S3 rho=0.5,50,100,100,0
+interacted,9,S3 rho=0.9,50,100,100,0
+pooled,1,S2 sd=0.5 r2=0.0,50,100,100,0
+pooled,2,S2 sd=0.5 r2=0.5,50,100,100,0
+pooled,3,S2 sd=0.5 r2=0.9,50,100,100,0
+pooled,4,S2 sd=1.0 r2=0.0,50,100,100,0
+pooled,5,S2 sd=1.0 r2=0.5,50,100,100,0
+pooled,6,S2 sd=1.0 r2=0.9,50,100,100,0
+pooled,7,S3 rho=0.0,50,100,100,0
+pooled,8,S3 rho=0.5,50,100,100,0
+pooled,9,S3 rho=0.9,50,100,100,0
+random_slope,5,S2 sd=1.0 r2=0.5,20,50,50,0
+random_slope,6,S2 sd=1.0 r2=0.9,20,50,50,0
+random_slope,8,S3 rho=0.5,20,50,50,0
+random_slope_logn,5,S2 sd=1.0 r2=0.5,20,50,50,0
+random_slope_logn,6,S2 sd=1.0 r2=0.9,20,50,50,0
+random_slope_logn,8,S3 rho=0.5,20,50,50,0
+subgroup,1,S2 sd=0.5 r2=0.0,50,100,100,0
+subgroup,2,S2 sd=0.5 r2=0.5,50,100,100,0
+subgroup,3,S2 sd=0.5 r2=0.9,50,100,100,0
+subgroup,4,S2 sd=1.0 r2=0.0,50,100,100,0
+subgroup,5,S2 sd=1.0 r2=0.5,50,100,100,0
+subgroup,6,S2 sd=1.0 r2=0.9,50,100,100,0
+subgroup,7,S3 rho=0.0,50,100,100,0
+subgroup,8,S3 rho=0.5,50,100,100,0
+subgroup,9,S3 rho=0.9,50,100,100,0

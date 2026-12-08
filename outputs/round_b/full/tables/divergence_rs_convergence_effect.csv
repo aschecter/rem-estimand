@@ -1,0 +1,5 @@
+unit,stat,pair,nonoverlap_all_resamples,nonoverlap_converged_only
+home-assistant/core,own_target,E3 activity_tier=1 vs random slope logn,False,True
+pytorch/pytorch,popularity_sq,E4 K3 class2 (n=5) vs random slope logn,False,True
+scikit-learn/scikit-learn,prior_edge,E1 pooled vs random slope logn,False,True
+scikit-learn/scikit-learn,prior_edge,E5 pooled + out-in vs random slope logn,False,True

@@ -1,0 +1,5 @@
+  B_logn_w: ok 118.6 s
+  C_logn_z: ok 129.6 s
+  C_rs: ok 131.5 s
+  D_logn_long: ok 320.5 s
+complete /scratch/USER/ormc_out/c02_r001.json 701.0 s

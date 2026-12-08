@@ -1,0 +1,5 @@
+project scikit-learn/scikit-learn
+actions after sessions/window: 13,627; burn-in 8,051
+choosers: 40 (platform bots 1, login-heuristic bots 2, core 17)
+modeled events: 4,644 (comments 2,823, reviews 1,821); skipped for < 2 alternatives: 0
+rows: 37,152; mean set size 8.00

@@ -1,0 +1,14 @@
+unit,K,rule,crosstab,cell,n_actors,n_events,class_counts,note
+pytorch/pytorch,2,drop,platform_bot x core,1|0,3,9029,"[1, 2]",under 10 actors; not fitted
+pytorch/pytorch,2,merge,login_bot,1,6,22675,"[2, 4]",under 10 actors; not fitted
+pytorch/pytorch,3,merge,login_bot,1,6,22675,"[1, 2, 3]",under 10 actors; not fitted
+home-assistant/core,3,merge,platform_bot,1,3,9250,"[0, 1, 2]",under 10 actors; not fitted
+home-assistant/core,4,drop,platform_bot x core,1|0,3,9250,"[2, 0, 1, 0]",under 10 actors; not fitted
+home-assistant/core,4,merge(=drop),platform_bot x core,1|0,3,9250,"[2, 0, 1, 0]",under 10 actors; not fitted
+rust-lang/rust,2,merge,login_bot,1,4,13402,"[2, 2]",under 10 actors; not fitted
+rust-lang/rust,3,merge,login_bot x core,1|1,3,13011,"[2, 0, 1]",under 10 actors; not fitted
+rust-lang/rust,3,merge,login_bot x core,1|0,1,391,"[0, 1, 0]",under 10 actors; not fitted
+rust-lang/rust,4,merge,login_bot x core,1|1,3,13011,"[0, 1, 1, 1]",under 10 actors; not fitted
+rust-lang/rust,4,merge,login_bot x core,1|0,1,391,"[1, 0, 0, 0]",under 10 actors; not fitted
+all,4,drop,login_bot x core,1|1,5,23086,"[0, 3, 2, 0]",under 10 actors; not fitted
+all,4,merge(=drop),login_bot x core,1|1,5,23086,"[0, 3, 2, 0]",under 10 actors; not fitted

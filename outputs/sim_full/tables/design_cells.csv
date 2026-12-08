@@ -1,0 +1,11 @@
+cell_index,cell,reps,rows,complete,max_runs,estimators,est_reps_min,truth_reps,mixture_K,mixture_reps,boot_cheap_reps,boot_cheap_tasks,boot_rs_reps,boot_rs_tasks
+0,S1,100,100,100,1,"capped,interacted,mixture_K1,mixture_K2,mixture_K3,pooled,random_slope,random_slope_logn,subgroup,two_stage",100,100,"1,2,3",100,0,0,0,0
+1,S2 sd=0.5 r2=0.0,100,100,100,1,"capped,interacted,mixture_K1,mixture_K2,mixture_K3,mixture_K4,pooled,random_slope,random_slope_logn,subgroup,two_stage",100,100,"1,2,3,4",100,50,50,0,0
+2,S2 sd=0.5 r2=0.5,100,100,100,1,"capped,interacted,mixture_K1,mixture_K2,mixture_K3,mixture_K4,pooled,random_slope,random_slope_logn,subgroup,two_stage",100,100,"1,2,3,4",100,50,50,0,0
+3,S2 sd=0.5 r2=0.9,100,100,100,1,"capped,interacted,mixture_K1,mixture_K2,mixture_K3,mixture_K4,pooled,random_slope,random_slope_logn,subgroup,two_stage",100,100,"1,2,3,4",100,50,50,0,0
+4,S2 sd=1.0 r2=0.0,100,100,100,1,"capped,interacted,mixture_K1,mixture_K2,mixture_K3,mixture_K4,pooled,random_slope,random_slope_logn,subgroup,two_stage",100,100,"1,2,3,4",100,50,50,0,0
+5,S2 sd=1.0 r2=0.5,100,100,100,1,"capped,interacted,mixture_K1,mixture_K2,mixture_K3,mixture_K4,pooled,random_slope,random_slope_logn,subgroup,two_stage",100,100,"1,2,3,4",100,50,50,20,100
+6,S2 sd=1.0 r2=0.9,100,100,100,1,"capped,interacted,mixture_K1,mixture_K2,mixture_K3,mixture_K4,pooled,random_slope,random_slope_logn,subgroup,two_stage",100,100,"1,2,3,4",100,50,50,20,100
+7,S3 rho=0.0,100,100,100,1,"capped,interacted,mixture_K1,mixture_K2,mixture_K3,pooled,random_slope,random_slope_logn,subgroup,two_stage",100,100,"1,2,3",100,50,50,0,0
+8,S3 rho=0.5,100,100,100,1,"capped,interacted,mixture_K1,mixture_K2,mixture_K3,pooled,random_slope,random_slope_logn,subgroup,two_stage",100,100,"1,2,3",100,50,50,20,100
+9,S3 rho=0.9,100,100,100,1,"capped,interacted,mixture_K1,mixture_K2,mixture_K3,pooled,random_slope,random_slope_logn,subgroup,two_stage",100,100,"1,2,3",100,50,50,0,0

@@ -1,0 +1,20 @@
+check,value,ok,source
+raw task JSONs present,400,True,s4/*.json vs w{0-3}_r{000-099}
+each world x rep once (JSON headers),400,True,"s4/*.json world_index, rep"
+JSON status == complete,400,True,s4/*.json status
+tasks with all 12 pieces present and error-free,400,True,s4/*.json fits
+attempt values per piece,1,True,s4/*.json attempts
+runs per task,1,True,s4/*.json runs
+"world name, delta and seed match sim_s4 WORLDS/world_seed",400,True,"s4/*.json world, delta, seed"
+fits.csv rows,12000,True,s4_collected/fits.csv
+"fits.csv rows identical (string level, every column) to rows rebuilt from JSON",12000,True,fits.csv vs s4/*.json (FULL check)
+worlds.csv rows identical to JSON headers,400,True,worlds.csv vs s4/*.json (FULL)
+true_label.csv rows identical to JSON naive_K1.true_label_alpha_raw,300,True,true_label.csv vs s4/*.json (FULL)
+worlds with true-label rows,W1,True,true_label.csv world
+"status.csv rows identical to JSON (status, runs, seconds_last_run)",400,True,status.csv vs s4/*.json
+errors.csv data rows,0,True,s4_collected/errors.csv
+problems.txt,"s4: 400/400 complete, 0 partial, 0 exhausted, 0 missing, 0 unreadable; fits with an unconverged start {'int_nf_K4': 93, 'int_fr_K4': 93, 'int_nf_K2': 22, 'int_nf_K3': 64, 'int_fr_K2': 25, 'int_fr_K3': 63} | ALL COMPLETE",True,s4_collected/problems.txt
+"fits with >= 1 unconverged start, recomputed from JSON","{""int_fr_K2"": 25, ""int_fr_K3"": 63, ""int_fr_K4"": 93, ""int_nf_K2"": 22, ""int_nf_K3"": 64, ""int_nf_K4"": 93}",True,"s4/*.json n_unconverged_starts, converged"
+max |stored BIC - (-2 loglik + log(n_actors) * n_par)|,1.16e-10,True,"fits.csv bic, loglik; worlds.csv n_actors; n_par naive 3K-1, int_nf 4K-1, int_fr 5K-1"
+max |sum pi - 1| per fit,1.33e-15,True,fits.csv pi
+fits whose hard sizes sum to n_actors,4800,True,fits.csv size; worlds.csv n_actors

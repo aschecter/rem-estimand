@@ -1,0 +1,6 @@
+unit,resamples,mix_checks,mix_match,subgroup_checks,subgroup_match
+pytorch/pytorch,200,600,600,2192,2192
+home-assistant/core,200,600,600,2179,2179
+scikit-learn/scikit-learn,200,600,600,2101,2101
+rust-lang/rust,200,600,600,1995,1995
+all,200,600,600,2200,2200

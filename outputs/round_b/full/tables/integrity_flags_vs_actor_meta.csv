@@ -1,0 +1,106 @@
+unit,version,flag,actors,disagreements,flagged
+pytorch/pytorch,primary,platform_bot,241,0,3
+pytorch/pytorch,primary,login_bot,241,0,6
+pytorch/pytorch,primary,any_bot,241,0,6
+pytorch/pytorch,primary,core,241,0,92
+pytorch/pytorch,primary,manual_bot,241,0,0
+pytorch/pytorch,primary,any_bot_ext,241,0,6
+pytorch/pytorch,primary,actor_n vs n_model,241,0,0
+pytorch/pytorch,nobots,platform_bot,235,0,0
+pytorch/pytorch,nobots,login_bot,235,0,0
+pytorch/pytorch,nobots,any_bot,235,0,0
+pytorch/pytorch,nobots,core,235,0,90
+pytorch/pytorch,nobots,manual_bot,235,0,0
+pytorch/pytorch,nobots,any_bot_ext,235,0,0
+pytorch/pytorch,nobots,actor_n vs n_model,235,0,0
+pytorch/pytorch,chooser10,platform_bot,190,0,3
+pytorch/pytorch,chooser10,login_bot,190,0,6
+pytorch/pytorch,chooser10,any_bot,190,0,6
+pytorch/pytorch,chooser10,core,190,0,76
+pytorch/pytorch,chooser10,manual_bot,190,0,0
+pytorch/pytorch,chooser10,any_bot_ext,190,0,6
+pytorch/pytorch,chooser10,actor_n vs n_model,190,0,0
+home-assistant/core,primary,platform_bot,312,0,3
+home-assistant/core,primary,login_bot,312,0,4
+home-assistant/core,primary,any_bot,312,0,4
+home-assistant/core,primary,core,312,0,42
+home-assistant/core,primary,manual_bot,312,0,0
+home-assistant/core,primary,any_bot_ext,312,0,4
+home-assistant/core,primary,actor_n vs n_model,312,30,-82
+home-assistant/core,nobots,platform_bot,308,0,0
+home-assistant/core,nobots,login_bot,308,0,0
+home-assistant/core,nobots,any_bot,308,0,0
+home-assistant/core,nobots,core,308,0,42
+home-assistant/core,nobots,manual_bot,308,0,0
+home-assistant/core,nobots,any_bot_ext,308,0,0
+home-assistant/core,nobots,actor_n vs n_model,308,29,-78
+home-assistant/core,chooser10,platform_bot,166,0,3
+home-assistant/core,chooser10,login_bot,166,0,3
+home-assistant/core,chooser10,any_bot,166,0,3
+home-assistant/core,chooser10,core,166,0,41
+home-assistant/core,chooser10,manual_bot,166,0,0
+home-assistant/core,chooser10,any_bot_ext,166,0,3
+home-assistant/core,chooser10,actor_n vs n_model,166,30,-82
+scikit-learn/scikit-learn,primary,platform_bot,32,0,1
+scikit-learn/scikit-learn,primary,login_bot,32,0,2
+scikit-learn/scikit-learn,primary,any_bot,32,0,2
+scikit-learn/scikit-learn,primary,core,32,0,16
+scikit-learn/scikit-learn,primary,manual_bot,32,0,0
+scikit-learn/scikit-learn,primary,any_bot_ext,32,0,2
+scikit-learn/scikit-learn,primary,actor_n vs n_model,32,0,0
+scikit-learn/scikit-learn,nobots,platform_bot,30,0,0
+scikit-learn/scikit-learn,nobots,login_bot,30,0,0
+scikit-learn/scikit-learn,nobots,any_bot,30,0,0
+scikit-learn/scikit-learn,nobots,core,30,0,16
+scikit-learn/scikit-learn,nobots,manual_bot,30,0,0
+scikit-learn/scikit-learn,nobots,any_bot_ext,30,0,0
+scikit-learn/scikit-learn,nobots,actor_n vs n_model,30,0,0
+scikit-learn/scikit-learn,chooser10,platform_bot,23,0,1
+scikit-learn/scikit-learn,chooser10,login_bot,23,0,2
+scikit-learn/scikit-learn,chooser10,any_bot,23,0,2
+scikit-learn/scikit-learn,chooser10,core,23,0,14
+scikit-learn/scikit-learn,chooser10,manual_bot,23,0,0
+scikit-learn/scikit-learn,chooser10,any_bot_ext,23,0,2
+scikit-learn/scikit-learn,chooser10,actor_n vs n_model,23,0,0
+rust-lang/rust,primary,platform_bot,212,0,0
+rust-lang/rust,primary,login_bot,212,0,4
+rust-lang/rust,primary,any_bot,212,0,4
+rust-lang/rust,primary,core,212,0,77
+rust-lang/rust,primary,manual_bot,212,0,2
+rust-lang/rust,primary,any_bot_ext,212,0,6
+rust-lang/rust,primary,actor_n vs n_model,212,0,0
+rust-lang/rust,nobots,platform_bot,206,0,0
+rust-lang/rust,nobots,login_bot,206,0,0
+rust-lang/rust,nobots,any_bot,206,0,0
+rust-lang/rust,nobots,core,206,0,72
+rust-lang/rust,nobots,manual_bot,206,0,0
+rust-lang/rust,nobots,any_bot_ext,206,0,0
+rust-lang/rust,nobots,actor_n vs n_model,206,0,0
+rust-lang/rust,chooser10,platform_bot,163,0,0
+rust-lang/rust,chooser10,login_bot,163,0,4
+rust-lang/rust,chooser10,any_bot,163,0,4
+rust-lang/rust,chooser10,core,163,0,72
+rust-lang/rust,chooser10,manual_bot,163,0,2
+rust-lang/rust,chooser10,any_bot_ext,163,0,6
+rust-lang/rust,chooser10,actor_n vs n_model,163,0,0
+all,primary,platform_bot,797,0,7
+all,primary,login_bot,797,0,16
+all,primary,any_bot,797,0,16
+all,primary,core,797,0,227
+all,primary,manual_bot,797,0,2
+all,primary,any_bot_ext,797,0,18
+all,primary,actor_n vs n_model,797,30,-82
+all,nobots,platform_bot,779,0,0
+all,nobots,login_bot,779,0,0
+all,nobots,any_bot,779,0,0
+all,nobots,core,779,0,220
+all,nobots,manual_bot,779,0,0
+all,nobots,any_bot_ext,779,0,0
+all,nobots,actor_n vs n_model,779,29,-78
+all,chooser10,platform_bot,542,0,7
+all,chooser10,login_bot,542,0,15
+all,chooser10,any_bot,542,0,15
+all,chooser10,core,542,0,203
+all,chooser10,manual_bot,542,0,2
+all,chooser10,any_bot_ext,542,0,17
+all,chooser10,actor_n vs n_model,542,30,-82

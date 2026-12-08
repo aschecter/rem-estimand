@@ -1,0 +1,4 @@
+K,reps,median_events_spread_mean,median_events_spread_max,slope_total_per_event_mean,slope_total_per_event_q05,slope_total_per_event_q95,spearman_total_eq_plus1,spearman_total_mean,spearman_recent_mean,spearman_total_vs_recent_mean,min_class_size_min
+2,100,13.2,16.0,0.6492774287798467,0.5608007790457389,0.7374604624996458,1.0,0.9999999999999999,-0.9999999999999999,-0.9999999999999999,214
+3,100,21.6,25.0,0.7149730003647374,0.6253166229108211,0.797455221041944,1.0,1.0,-1.0,-1.0,99
+4,100,26.795,31.5,0.7404445543318182,0.64675210789246,0.8349059102422481,1.0,1.0,-1.0,-1.0,53

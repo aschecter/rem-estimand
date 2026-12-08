@@ -1,0 +1,27 @@
+# Python / R / OS
+__pycache__/
+*.pyc
+.venv/
+venv/
+.verify_venv/
+.env
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store
+Thumbs.db
+*conflicted copy*
+
+# release working files
+_repro_meta/
+_repro_excluded/
+
+# written by run_all.sh, not part of the release
+outputs/**/summary.md
+outputs/tables_paper/paper/supplement_tables_S11_S12.docx
+
+# staged copies made by cluster/stage.sh
+cluster/*/code/
+cluster/*/outputs/
+cluster/*/tests/
+cluster/*/logs/

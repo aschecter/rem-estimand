@@ -1,0 +1,19 @@
+Data and results license
+
+Everything under outputs/ (the choice data, the collected results, the tables and the figures)
+is Copyright (c) 2026 Aaron Schecter and is licensed under the Creative Commons Attribution 4.0
+International License (CC BY 4.0).
+
+Full license text: https://creativecommons.org/licenses/by/4.0/legalcode
+Summary:           https://creativecommons.org/licenses/by/4.0/
+
+You may share and adapt the material for any purpose, provided you give appropriate credit,
+link to the license, and indicate if changes were made. To give credit, cite the paper as shown
+in CITATION.cff.
+
+The choice data are derived from public activity records of four open-source projects on GitHub,
+obtained through the GitHub REST API. Use of those underlying records is also subject to GitHub's
+terms of service. Account names of people have been replaced by codes; do not attempt to
+re-identify them.
+
+The code in this repository is licensed separately under the MIT License (see LICENSE).

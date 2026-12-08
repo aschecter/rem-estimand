@@ -1,0 +1,6 @@
+main 0
+main 500
+main 800
+main 900
+boot_cheap 200
+boot_rs 0

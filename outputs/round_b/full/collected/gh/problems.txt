@@ -1,0 +1,6 @@
+manual bot list: ['rust-lang/rust|rust-log-analyzer', 'rust-lang/rust|rust-timer'] (sha256 281b13f49f07)
+main: 25/25 complete, 0 partial, 0 exhausted, 0 missing, 0 unreadable, 0 stale; flags {'mixture_K4_unstable': 7, 'random_slope_logn_unconverged': 3, 'mixture_K2_unstable': 6, 'mixture_K3_unstable': 6}
+boot_cheap: 20/20 complete, 0 partial, 0 exhausted, 0 missing, 0 unreadable, 0 stale; flags {}
+boot_rs: 100/100 complete, 0 partial, 0 exhausted, 0 missing, 0 unreadable, 0 stale; flags {'random_slope_logn_unconverged': 207, 'random_slope_unconverged': 9}
+boot_mix: 100/100 complete, 0 partial, 0 exhausted, 0 missing, 0 unreadable, 0 stale; flags {}
+ALL COMPLETE

@@ -1,0 +1,26 @@
+unit,version,n_actors,n_events,dropped_sets,t31_active_choosers,t31_modeled_events,meta_expected_actors,meta_expected_events_before_drop,events_plus_dropped,removed,pilot2_actors_events,pilot1_actors_events
+pytorch/pytorch,primary,241,52838,0,241,52838,241,52838,52838.0,,241/52838,
+pytorch/pytorch,nobots,235,30163,0,241,52838,235,30163,,"{""actors_any_bot"": 6, ""events_any_bot"": 22675, ""actors_manual_only"": 0, ""events_manual_only"": 0}",,235/30163
+pytorch/pytorch,humanhist,241,52838,0,241,52838,241,52838,52838.0,,,
+pytorch/pytorch,chooser10,190,52635,0,241,52838,190,52635,,,,
+pytorch/pytorch,butts,241,52838,0,241,52838,241,52838,52838.0,,,
+home-assistant/core,primary,312,33137,82,312,33219,312,33219,33219.0,,,
+home-assistant/core,nobots,308,23884,82,312,33219,308,23962,,"{""actors_any_bot"": 4, ""events_any_bot"": 9253, ""actors_manual_only"": 0, ""events_manual_only"": 0}",,
+home-assistant/core,humanhist,312,33137,82,312,33219,312,33219,33219.0,,,
+home-assistant/core,chooser10,166,32527,82,312,33219,166,32609,,,,
+home-assistant/core,butts,312,33137,82,312,33219,312,33219,33219.0,,,
+scikit-learn/scikit-learn,primary,32,4644,0,32,4644,32,4644,4644.0,,32/4644,32/4644
+scikit-learn/scikit-learn,nobots,30,4104,0,32,4644,30,4104,,"{""actors_any_bot"": 2, ""events_any_bot"": 540, ""actors_manual_only"": 0, ""events_manual_only"": 0}",,
+scikit-learn/scikit-learn,humanhist,32,4644,0,32,4644,32,4644,4644.0,,,
+scikit-learn/scikit-learn,chooser10,23,4599,0,32,4644,23,4599,,,,
+scikit-learn/scikit-learn,butts,32,4644,0,32,4644,32,4644,4644.0,,,
+rust-lang/rust,primary,212,45641,0,212,45641,212,45641,45641.0,,,
+rust-lang/rust,nobots,206,25625,0,212,45641,206,25625,,"{""actors_any_bot"": 4, ""events_any_bot"": 13402, ""actors_manual_only"": 2, ""events_manual_only"": 6614}",,
+rust-lang/rust,humanhist,212,45641,0,212,45641,212,45641,45641.0,,,
+rust-lang/rust,chooser10,163,45434,0,212,45641,163,45434,,,,
+rust-lang/rust,butts,212,45641,0,212,45641,212,45641,45641.0,,,
+all,primary,797,136260,82,797,136342,797,136342,136342.0,,797/136260,797/136260
+all,nobots,779,83776,82,797,136342,779,83854,,"{""actors_any_bot"": 16, ""events_any_bot"": 45870, ""actors_manual_only"": 2, ""events_manual_only"": 6614}",,
+all,humanhist,797,136260,82,797,136342,797,136342,136342.0,,,
+all,chooser10,542,135195,82,797,136342,542,135277,,,542/135195,542/135195
+all,butts,797,136260,82,797,136342,797,136342,136342.0,,,

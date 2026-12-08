@@ -1,0 +1,66 @@
+task line 7: unit pytorch/pytorch spec E1 (job 50710232_3, node e3-1, 2026-12-01 14:08:37)
+export pytorch/pytorch: rows 422704, strata 52838, targets 23724, dropped sets 0, 10.8 MB, md5 74609f66c2f16df68c918768b208203f, 8.6 s -> /scratch/USER/ormr_out/export/pytorch__pytorch.csv.gz
+start pytorch__pytorch E1 quick=FALSE attempt 1  (2026-12-01 14:08:51, pid 167706, host e3-1)
+R R version 4.4.2 (2024-10-31) | survival 3.8.13 | coxme 2.2.22 | bdsmatrix 1.3.7
+read 422704 rows x 13 columns from /scratch/USER/ormr_out/export/pytorch__pytorch.csv.gz (1.5 s)
+checked: 422704 rows, 52838 strata, 23724 targets, 8 rows and one chosen row per stratum
+coxph: 7 iterations, loglik -24583.895764 (Python -24583.895764), max |beta - Python| = 3.06e-14, 3.0 s
+COXPH CHECK PASSED (max |diff| 3.06e-14 <= 1e-04)
+coxme (default): fitted in 6831.3 s; checkpoint /scratch/USER/ormr_out/fits/pytorch__pytorch__E1.coxme.rds
+---- print(coxme fit)
+Cox mixed-effects model fit by maximum likelihood
+  Data: d
+  events, n = 52838, 422704
+  Iterations= 20 168 
+                    NULL Integrated    Fitted
+Log-likelihood -109873.5  -23778.16 -19132.01
+
+                     Chisq      df p      AIC      BIC
+Integrated loglik 172190.8    9.00 0 172172.8 172092.9
+ Penalized loglik 181483.0 4124.84 0 173233.4 136625.4
+
+Model:  f_me 
+Fixed coefficients
+                    coef  exp(coef)   se(coef)       z       p
+prior_edge     0.6961072 2.00592883 0.01050910   66.24 0.0e+00
+popularity    -1.2776381 0.27869477 0.03986380  -32.05 0.0e+00
+popularity_sq  0.3721181 1.45080434 0.01460572   25.48 0.0e+00
+four_cycle     0.6051826 1.83158669 0.03134706   19.31 0.0e+00
+target_age    -2.9133935 0.05429118 0.02096632 -138.96 0.0e+00
+response       0.1501477 1.16200580 0.00780382   19.24 0.0e+00
+is_pr          0.2656897 1.30433026 0.04365024    6.09 1.2e-09
+own_target     1.5683788 4.79886174 0.05596369   28.02 0.0e+00
+
+Random effects
+ Group    Variable  Std Dev   Variance 
+ target_f Intercept 0.8230057 0.6773384
+---- components of the coxme object
+List of 20
+ $ coefficients    : Named num [1:8] 0.696 -1.278 0.372 0.605 -2.913 ...
+ $ frail           :List of 1
+ $ penalty         : num 1920
+ $ loglik          : Named num [1:3] -109874 -23778 -21052
+ $ variance        :Formal class 'bdsmatrix' [package "bdsmatrix"] with 6 slots
+ $ df              : num [1:2] 9 4125
+ $ hmat            :Formal class 'gchol.bdsmatrix' [package "bdsmatrix"] with 6 slots
+ $ iter            : num [1:2] 20 168
+ $ control         :List of 12
+ $ u               : num [1:23732] 3.59e-04 -8.85e-06 -8.27e-06 -8.26e-06 1.88e-05 ...
+ $ means           : num [1:8] 2.40e-14 -8.13e-15 1.00 -5.85e-14 1.09e-16 ...
+ $ scale           : num [1:8] 0.543 0.864 0.624 0.903 0.861 ...
+ $ linear.predictor: num [1:422704] 6.806 -2.532 -0.618 -1.756 3.147 ...
+ $ vcoef           :List of 1
+ $ n               : num [1:2] 52838 422704
+ $ terms           :Classes 'terms', 'formula'  language Surv(time1, chosen) ~ prior_edge + popularity + popularity_sq + four_cycle +      target_age + response + is_pr +| __truncated__
+ $ formulaList     :List of 2
+ $ y               : 'Surv' num [1:422704, 1:2] 1  1+ 1+ 1+ 1+ 1+ 1+ 1+ 1  1+ ...
+ $ call            : language coxme(formula = f_me, data = d, ties = "breslow")
+ $ ties            : chr "breslow"
+----
+recomputed PPL -21052.382930 vs coxme loglik[3] -21052.382930 (diff 3.64e-11); Laplace(diag) -23778.155626 vs loglik[2] -23778.155626 (diff 3.27e-11); null -109873.5322 vs loglik[1] -109873.5322
+coxme: sigma^2 0.67734 (sd 0.8230), integrated -23778.1556, penalized -21052.3829, plain -24583.8958, LR 1611.480; iter 20 168
+inner convergence: max|grad beta| 2.04e-06, max|grad b| 8.64e-04, Newton step left on beta 9.81e-06, PPL gain left 5.54e-06
+profile: sigma^2 x 0.5 -> integrated -23872.1860 (estimate -23778.1556)
+profile: sigma^2 x 2 -> integrated -23920.3060 (estimate -23778.1556)
+complete /scratch/USER/ormr_out/fits/pytorch__pytorch__E1.result.csv  (7330.7 s this run)
+Rscript exit status 0 (2026-12-01 16:11:02)

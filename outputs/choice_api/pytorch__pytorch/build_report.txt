@@ -1,0 +1,5 @@
+project pytorch/pytorch
+actions after sessions/window: 141,395; burn-in 81,231
+choosers: 274 (platform bots 3, login-heuristic bots 6, core 100)
+modeled events: 52,838 (comments 40,393, reviews 12,445); skipped for < 2 alternatives: 0
+rows: 422,704; mean set size 8.00

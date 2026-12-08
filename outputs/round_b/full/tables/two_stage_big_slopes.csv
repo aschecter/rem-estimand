@@ -1,0 +1,46 @@
+unit,column,actors,big_all,big_any_bot,n_any_bot,big_manual_list_only,n_manual_list_only,big_human,n_human
+pytorch/pytorch,prior_edge,88,10,0,6,0,0,10,82
+pytorch/pytorch,popularity,88,8,1,6,0,0,7,82
+pytorch/pytorch,popularity_sq,88,4,0,6,0,0,4,82
+pytorch/pytorch,four_cycle,88,7,0,6,0,0,7,82
+pytorch/pytorch,target_age,88,14,2,6,0,0,12,82
+pytorch/pytorch,response,88,3,0,6,0,0,3,82
+pytorch/pytorch,is_pr,88,15,5,6,0,0,10,82
+pytorch/pytorch,own_target,88,13,0,6,0,0,13,82
+pytorch/pytorch,(any column),88,30,5,6,0,0,25,82
+home-assistant/core,prior_edge,42,3,0,3,0,0,3,39
+home-assistant/core,popularity,42,1,0,3,0,0,1,39
+home-assistant/core,popularity_sq,42,1,0,3,0,0,1,39
+home-assistant/core,four_cycle,42,1,0,3,0,0,1,39
+home-assistant/core,target_age,42,1,0,3,0,0,1,39
+home-assistant/core,response,42,2,0,3,0,0,2,39
+home-assistant/core,is_pr,42,3,2,3,0,0,1,39
+home-assistant/core,own_target,42,2,0,3,0,0,2,39
+home-assistant/core,(any column),42,7,2,3,0,0,5,39
+scikit-learn/scikit-learn,prior_edge,12,0,0,1,0,0,0,11
+scikit-learn/scikit-learn,popularity,12,0,0,1,0,0,0,11
+scikit-learn/scikit-learn,popularity_sq,12,0,0,1,0,0,0,11
+scikit-learn/scikit-learn,four_cycle,12,0,0,1,0,0,0,11
+scikit-learn/scikit-learn,target_age,12,0,0,1,0,0,0,11
+scikit-learn/scikit-learn,response,12,2,1,1,0,0,1,11
+scikit-learn/scikit-learn,is_pr,12,1,1,1,0,0,0,11
+scikit-learn/scikit-learn,own_target,12,0,0,1,0,0,0,11
+scikit-learn/scikit-learn,(any column),12,2,1,1,0,0,1,11
+rust-lang/rust,prior_edge,57,1,0,4,0,2,1,51
+rust-lang/rust,popularity,57,0,0,4,0,2,0,51
+rust-lang/rust,popularity_sq,57,0,0,4,0,2,0,51
+rust-lang/rust,four_cycle,57,0,0,4,0,2,0,51
+rust-lang/rust,target_age,57,2,1,4,0,2,1,51
+rust-lang/rust,response,57,1,0,4,0,2,1,51
+rust-lang/rust,is_pr,57,6,3,4,2,2,1,51
+rust-lang/rust,own_target,57,7,0,4,0,2,7,51
+rust-lang/rust,(any column),57,13,3,4,2,2,8,51
+all,prior_edge,199,14,0,14,0,2,14,183
+all,popularity,199,9,1,14,0,2,8,183
+all,popularity_sq,199,5,0,14,0,2,5,183
+all,four_cycle,199,8,0,14,0,2,8,183
+all,target_age,199,17,3,14,0,2,14,183
+all,response,199,8,1,14,0,2,7,183
+all,is_pr,199,25,11,14,2,2,12,183
+all,own_target,199,22,0,14,0,2,22,183
+all,(any column),199,52,11,14,2,2,39,183

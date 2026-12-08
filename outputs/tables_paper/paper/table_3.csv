@@ -1,0 +1,6 @@
+unit,actors,modeled events,events used in fits,median events per actor,share of events held by top 5% of actors,share of prior edge weight held by top 5% of actors,actors carrying half of the prior edge weight,bot accounts (flagged),share of events from bot accounts,share of prior edge weight on bot accounts,accounts removed in without-bot fits,"share of events, bot accounts plus the two automation accounts added after the pilot","share of prior edge weight, same accounts"
+pytorch,241,52838,52838,50,0.57,0.71,4,6,0.43,0.51,6,0.43,0.51
+home-assistant,312,33219,33137,11,0.70,0.68,7,4,0.28,0.12,4,0.28,0.12
+rust,212,45641,45641,29.5,0.62,0.76,3,4,0.29,0.39,6,0.44,0.56
+scikit-learn,32,4644,4644,35.5,0.29,0.43,3,2,0.12,-0.01,2,0.12,-0.01
+all four projects,797,136342,136260,24,0.61,0.70,12,16,0.34,0.34,18,0.39,0.39

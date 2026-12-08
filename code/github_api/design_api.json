@@ -1,0 +1,56 @@
+{
+  "_status": "FROZEN at gate G3, 2026-11-09. Repository list approved 2026-11-06. Any change needs a ledger row.",
+  "repos": [
+    "pytorch/pytorch",
+    "home-assistant/core",
+    "scikit-learn/scikit-learn",
+    "rust-lang/rust"
+  ],
+  "alternate_repos": [
+    "kubernetes/kubernetes",
+    "grafana/grafana"
+  ],
+  "repo_selection_rule": "Large, active public projects with an issue tracker and a PR review culture. Each has at least one GitHub App bot ([bot], type=Bot) and at least one bot-like regular account (e.g., pytorch's facebook-github-bot, rust's bors), so the platform bot label and the login heuristic can disagree. Sizes and domains vary.",
+  "window_start": "2023-09-01",
+  "burnin_end": "2024-03-01",
+  "window_end": "2024-06-30",
+  "choice_actions": [
+    "conversation comment",
+    "review (from the per-PR reviews endpoint; review comments are not used in any repo)"
+  ],
+  "history_only": [
+    "openings (from targets.created_at)",
+    "closes and merges (state changes from closed_at / merged_at; the closer is not observed)"
+  ],
+  "risk_set": {
+    "comment": "issues and PRs open at t (created before t, not closed at t), plus targets closed within the past 30 days that had activity in [t-30d, t)",
+    "review": "PRs open at t",
+    "n_alternatives": 7,
+    "sampling": "uniform without replacement from the action's risk set"
+  },
+  "session_gap_minutes": 5,
+  "actor_unit": "account within project (an account active in two sampled projects is two actors)",
+  "chooser_rule": "At least 15 choice actions in the burn-in (Sep 2023 - Feb 2024). Sensitivity for the actor-level estimands (E2, E4): also require at least 10 model-period events, reported as selecting on the outcome period. Thin actors are otherwise handled by shrinkage.",
+  "inference": "projects are too few to resample: bootstrap actors within project, and report each project and the pooled fit (with project-specific statistic means)",
+  "metadata_labels": [
+    "platform bot (author_type == Bot)",
+    "bot-like login heuristic",
+    "core role (author_association OWNER/MEMBER/COLLABORATOR, modal per account)",
+    "activity tier (burn-in action terciles within project)",
+    "dominant effort type (review share above vs. at or below the project median)"
+  ],
+  "repos_approved": "2026-11-06",
+  "review_comments": "Not used (G3). /pulls/comments returned HTTP 500 on pytorch and rust; in scikit-learn only 0.14% of review comments fell outside a pulled review. Reviews only, identically in all repos.",
+  "bots": {
+    "as_choosers": "Kept in all primary fits. Sensitivity: refit without accounts flagged by the platform label OR the login heuristic.",
+    "in_history": "Primary: every action counts toward the history statistics. Sensitivity: popularity, four_cycle, response and n_total recomputed without bot actions (columns *_h); the actor's own prior_edge and activity are unchanged. E1/E5 are refit on that version.",
+    "bot_flag": "platform (author_type == Bot on any action or opening in the project) OR login heuristic"
+  },
+  "statistics": {
+    "set": "Quintane et al. (2014) translated to the choice side: prior_edge, popularity, popularity^2, out_in (activity x popularity), four_cycle, target_age, response. Target covariates: is_pr, own_target.",
+    "scaling": "Primary: log(1+count), standardized; popularity^2 = square of the standardized log term. Robustness: Butts/Quintane shares, standardized; popularity^2 = the raw share squared, then standardized.",
+    "dropped": "severity (labels on 0-6% of target rows, and only as of the pull date)",
+    "optional_terms": "none (no effort split, no core x popularity)"
+  },
+  "g3_decided": "2026-11-09"
+}

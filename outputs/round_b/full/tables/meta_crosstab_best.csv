@@ -1,0 +1,226 @@
+unit,K,stable,rule,rank,subset,ari,cells_ge10,actors_in_ge10,actors_in_small,case_6_5
+pytorch/pytorch,2,True,ari_merge_small,1,login_bot,0.5440199669900567,1,235,6,>= 0.50 (flag before writing)
+pytorch/pytorch,2,True,ari_merge_small,2,platform_bot x login_bot,0.5440199669900567,1,235,6,>= 0.50 (flag before writing)
+pytorch/pytorch,2,True,ari_merge_small,3,platform_bot,0.3410996594317899,1,238,3,0.30-0.50 (report as is)
+pytorch/pytorch,2,True,ari_merge_small,4,login_bot x core,0.06390041493775933,2,235,6,< 0.30
+pytorch/pytorch,2,True,ari_merge_small,5,platform_bot x login_bot x core,0.06390041493775933,2,235,6,< 0.30
+pytorch/pytorch,2,True,ari_drop_small,1,platform_bot x core,0.0048961221076285685,2,238,3,< 0.30
+pytorch/pytorch,2,True,ari_drop_small,2,login_bot x core,0.003579518317101535,2,235,6,< 0.30
+pytorch/pytorch,2,True,ari_drop_small,3,platform_bot x login_bot x core,0.003579518317101535,2,235,6,< 0.30
+pytorch/pytorch,2,True,ari_drop_small,4,core x activity_tier x effort_high,0.00298489161779527,10,223,18,< 0.30
+pytorch/pytorch,2,True,ari_drop_small,5,activity_tier x effort_high,0.0012247301551266375,6,241,0,< 0.30
+pytorch/pytorch,2,True,ari_raw,1,platform_bot x login_bot,0.5448505285768246,1,235,6,>= 0.50 (flag before writing)
+pytorch/pytorch,2,True,ari_raw,2,login_bot,0.5440199669900567,1,235,6,>= 0.50 (flag before writing)
+pytorch/pytorch,2,True,ari_raw,3,platform_bot,0.3410996594317899,1,238,3,0.30-0.50 (report as is)
+pytorch/pytorch,2,True,ari_raw,4,platform_bot x login_bot x core,0.06445120654596272,2,235,6,< 0.30
+pytorch/pytorch,2,True,ari_raw,5,login_bot x core,0.06435133427047396,2,235,6,< 0.30
+pytorch/pytorch,3,True,ari_merge_small,1,login_bot,0.5927246688148944,1,235,6,>= 0.50 (flag before writing)
+pytorch/pytorch,3,True,ari_merge_small,2,platform_bot x login_bot,0.5927246688148944,1,235,6,>= 0.50 (flag before writing)
+pytorch/pytorch,3,True,ari_merge_small,3,platform_bot,0.380871668763832,1,238,3,0.30-0.50 (report as is)
+pytorch/pytorch,3,True,ari_merge_small,4,login_bot x core,0.06044260027662517,2,235,6,< 0.30
+pytorch/pytorch,3,True,ari_merge_small,5,platform_bot x login_bot x core,0.06044260027662517,2,235,6,< 0.30
+pytorch/pytorch,3,True,ari_drop_small,1,activity_tier x effort_high,0.004154978497972858,6,241,0,< 0.30
+pytorch/pytorch,3,True,ari_drop_small,2,effort_high,0.004100683536312843,2,241,0,< 0.30
+pytorch/pytorch,3,True,ari_drop_small,3,core x activity_tier x effort_high,0.004063028578562694,10,223,18,< 0.30
+pytorch/pytorch,3,True,ari_drop_small,4,platform_bot x effort_high,0.002906492944238147,2,238,3,< 0.30
+pytorch/pytorch,3,True,ari_drop_small,5,platform_bot x core x activity_tier x effort_high,0.0016734549320721129,10,220,21,< 0.30
+pytorch/pytorch,3,True,ari_raw,1,platform_bot x login_bot,0.5948751435004952,1,235,6,>= 0.50 (flag before writing)
+pytorch/pytorch,3,True,ari_raw,2,login_bot,0.5927246688148944,1,235,6,>= 0.50 (flag before writing)
+pytorch/pytorch,3,True,ari_raw,3,platform_bot,0.380871668763832,1,238,3,0.30-0.50 (report as is)
+pytorch/pytorch,3,True,ari_raw,4,platform_bot x login_bot x core,0.06142100311628404,2,235,6,< 0.30
+pytorch/pytorch,3,True,ari_raw,5,login_bot x core,0.061317676957766534,2,235,6,< 0.30
+pytorch/pytorch,4,False,ari_merge_small,1,login_bot,0.30597409027147454,1,235,6,0.30-0.50 (report as is)
+pytorch/pytorch,4,False,ari_merge_small,2,platform_bot x login_bot,0.30597409027147454,1,235,6,0.30-0.50 (report as is)
+pytorch/pytorch,4,False,ari_merge_small,3,platform_bot,0.2032213794177398,1,238,3,< 0.30
+pytorch/pytorch,4,False,ari_merge_small,4,login_bot x effort_high,0.08301732437711824,2,235,6,< 0.30
+pytorch/pytorch,4,False,ari_merge_small,5,platform_bot x login_bot x effort_high,0.08301732437711824,2,235,6,< 0.30
+pytorch/pytorch,4,False,ari_drop_small,1,effort_high,0.025668245163966263,2,241,0,< 0.30
+pytorch/pytorch,4,False,ari_drop_small,2,login_bot x effort_high,0.023585496910477347,2,235,6,< 0.30
+pytorch/pytorch,4,False,ari_drop_small,3,platform_bot x login_bot x effort_high,0.023585496910477347,2,235,6,< 0.30
+pytorch/pytorch,4,False,ari_drop_small,4,platform_bot x effort_high,0.023560682786984994,2,238,3,< 0.30
+pytorch/pytorch,4,False,ari_drop_small,5,activity_tier x effort_high,0.012576345354445894,6,241,0,< 0.30
+pytorch/pytorch,4,False,ari_raw,1,platform_bot x login_bot,0.30746955169555074,1,235,6,0.30-0.50 (report as is)
+pytorch/pytorch,4,False,ari_raw,2,login_bot,0.30597409027147454,1,235,6,0.30-0.50 (report as is)
+pytorch/pytorch,4,False,ari_raw,3,platform_bot,0.2032213794177398,1,238,3,< 0.30
+pytorch/pytorch,4,False,ari_raw,4,platform_bot x login_bot x effort_high,0.08370967977017231,2,235,6,< 0.30
+pytorch/pytorch,4,False,ari_raw,5,login_bot x effort_high,0.08301732437711824,2,235,6,< 0.30
+home-assistant/core,2,False,ari_merge_small,1,platform_bot,0.06315135303060447,1,309,3,< 0.30
+home-assistant/core,2,False,ari_merge_small,2,login_bot,0.05668719420321461,1,308,4,< 0.30
+home-assistant/core,2,False,ari_merge_small,3,platform_bot x login_bot,0.05668719420321461,1,308,4,< 0.30
+home-assistant/core,2,False,ari_merge_small,4,platform_bot x effort_high,0.052252896472872574,2,309,3,< 0.30
+home-assistant/core,2,False,ari_merge_small,5,login_bot x effort_high,0.04972541031943351,2,308,4,< 0.30
+home-assistant/core,2,False,ari_drop_small,1,effort_high,0.04037982926316638,2,312,0,< 0.30
+home-assistant/core,2,False,ari_drop_small,2,platform_bot x effort_high,0.03810219495061711,2,309,3,< 0.30
+home-assistant/core,2,False,ari_drop_small,3,login_bot x effort_high,0.03740071082257704,2,308,4,< 0.30
+home-assistant/core,2,False,ari_drop_small,4,platform_bot x login_bot x effort_high,0.03740071082257704,2,308,4,< 0.30
+home-assistant/core,2,False,ari_drop_small,5,login_bot x activity_tier,0.02223453780710063,3,308,4,< 0.30
+home-assistant/core,2,False,ari_raw,1,platform_bot,0.06315135303060447,1,309,3,< 0.30
+home-assistant/core,2,False,ari_raw,2,platform_bot x login_bot,0.056902275584247194,1,308,4,< 0.30
+home-assistant/core,2,False,ari_raw,3,login_bot,0.05668719420321461,1,308,4,< 0.30
+home-assistant/core,2,False,ari_raw,4,platform_bot x effort_high,0.052252896472872574,2,309,3,< 0.30
+home-assistant/core,2,False,ari_raw,5,login_bot x effort_high,0.0498297387696068,2,308,4,< 0.30
+home-assistant/core,3,True,ari_merge_small,1,platform_bot,0.31294768767750264,1,309,3,0.30-0.50 (report as is)
+home-assistant/core,3,True,ari_merge_small,2,login_bot,0.29174682701623367,1,308,4,< 0.30
+home-assistant/core,3,True,ari_merge_small,3,platform_bot x login_bot,0.29174682701623367,1,308,4,< 0.30
+home-assistant/core,3,True,ari_merge_small,4,platform_bot x core,0.06841087292135734,2,309,3,< 0.30
+home-assistant/core,3,True,ari_merge_small,5,login_bot x core,0.06518014359314879,2,308,4,< 0.30
+home-assistant/core,3,True,ari_drop_small,1,effort_high,0.011682334822375318,2,312,0,< 0.30
+home-assistant/core,3,True,ari_drop_small,2,login_bot x activity_tier,0.010430674282528335,3,308,4,< 0.30
+home-assistant/core,3,True,ari_drop_small,3,platform_bot x login_bot x activity_tier,0.010430674282528335,3,308,4,< 0.30
+home-assistant/core,3,True,ari_drop_small,4,platform_bot x activity_tier,0.010379570275403609,3,309,3,< 0.30
+home-assistant/core,3,True,ari_drop_small,5,activity_tier x effort_high,0.007909740085843166,6,312,0,< 0.30
+home-assistant/core,3,True,ari_raw,1,platform_bot,0.31294768767750264,1,309,3,0.30-0.50 (report as is)
+home-assistant/core,3,True,ari_raw,2,platform_bot x login_bot,0.29261112686047286,1,308,4,< 0.30
+home-assistant/core,3,True,ari_raw,3,login_bot,0.29174682701623367,1,308,4,< 0.30
+home-assistant/core,3,True,ari_raw,4,platform_bot x core,0.06841087292135734,2,309,3,< 0.30
+home-assistant/core,3,True,ari_raw,5,platform_bot x login_bot x core,0.06554256283620154,2,308,4,< 0.30
+home-assistant/core,4,True,ari_merge_small,1,platform_bot x core,0.4383072651020039,2,309,3,0.30-0.50 (report as is)
+home-assistant/core,4,True,ari_merge_small,2,login_bot x core,0.42868514283348713,2,308,4,0.30-0.50 (report as is)
+home-assistant/core,4,True,ari_merge_small,3,platform_bot x login_bot x core,0.42868514283348713,2,308,4,0.30-0.50 (report as is)
+home-assistant/core,4,True,ari_merge_small,4,core,0.3651690932406261,2,312,0,0.30-0.50 (report as is)
+home-assistant/core,4,True,ari_merge_small,5,platform_bot,0.19876013204215776,1,309,3,< 0.30
+home-assistant/core,4,True,ari_drop_small,1,platform_bot x core,0.3920986789980465,2,309,3,0.30-0.50 (report as is)
+home-assistant/core,4,True,ari_drop_small,2,login_bot x core,0.3917147630376218,2,308,4,0.30-0.50 (report as is)
+home-assistant/core,4,True,ari_drop_small,3,platform_bot x login_bot x core,0.3917147630376218,2,308,4,0.30-0.50 (report as is)
+home-assistant/core,4,True,ari_drop_small,4,core,0.3651690932406261,2,312,0,0.30-0.50 (report as is)
+home-assistant/core,4,True,ari_drop_small,5,login_bot x core x effort_high,0.1004732362052737,3,304,8,< 0.30
+home-assistant/core,4,True,ari_raw,1,platform_bot x core,0.4383072651020039,2,309,3,0.30-0.50 (report as is)
+home-assistant/core,4,True,ari_raw,2,platform_bot x login_bot x core,0.4289484401155207,2,308,4,0.30-0.50 (report as is)
+home-assistant/core,4,True,ari_raw,3,login_bot x core,0.42868514283348713,2,308,4,0.30-0.50 (report as is)
+home-assistant/core,4,True,ari_raw,4,core,0.3651690932406261,2,312,0,0.30-0.50 (report as is)
+home-assistant/core,4,True,ari_raw,5,platform_bot,0.19876013204215776,1,309,3,< 0.30
+scikit-learn/scikit-learn,2,False,ari_merge_small,1,platform_bot,0.24895222129086336,1,31,1,< 0.30
+scikit-learn/scikit-learn,2,False,ari_merge_small,2,login_bot,0.16840536512667661,1,30,2,< 0.30
+scikit-learn/scikit-learn,2,False,ari_merge_small,3,platform_bot x login_bot,0.16840536512667661,1,30,2,< 0.30
+scikit-learn/scikit-learn,2,False,ari_merge_small,4,platform_bot x core,0.06375676645398812,2,31,1,< 0.30
+scikit-learn/scikit-learn,2,False,ari_merge_small,5,platform_bot x effort_high,0.05601921906931033,2,31,1,< 0.30
+scikit-learn/scikit-learn,2,False,ari_drop_small,1,platform_bot,0.0,1,31,1,< 0.30
+scikit-learn/scikit-learn,2,False,ari_drop_small,2,login_bot,0.0,1,30,2,< 0.30
+scikit-learn/scikit-learn,2,False,ari_drop_small,3,platform_bot x login_bot,0.0,1,30,2,< 0.30
+scikit-learn/scikit-learn,2,False,ari_drop_small,4,core x activity_tier,0.0,1,11,21,< 0.30
+scikit-learn/scikit-learn,2,False,ari_drop_small,5,activity_tier x effort_high,0.0,1,11,21,< 0.30
+scikit-learn/scikit-learn,2,False,ari_raw,1,platform_bot,0.24895222129086336,1,31,1,< 0.30
+scikit-learn/scikit-learn,2,False,ari_raw,2,platform_bot x login_bot,0.17687563470636317,1,30,2,< 0.30
+scikit-learn/scikit-learn,2,False,ari_raw,3,login_bot,0.16840536512667661,1,30,2,< 0.30
+scikit-learn/scikit-learn,2,False,ari_raw,4,platform_bot x core,0.06375676645398812,2,31,1,< 0.30
+scikit-learn/scikit-learn,2,False,ari_raw,5,platform_bot x effort_high,0.05601921906931033,2,31,1,< 0.30
+scikit-learn/scikit-learn,3,False,ari_merge_small,1,platform_bot,0.29238329238329236,1,31,1,< 0.30
+scikit-learn/scikit-learn,3,False,ari_merge_small,2,login_bot,0.2078416073344387,1,30,2,< 0.30
+scikit-learn/scikit-learn,3,False,ari_merge_small,3,platform_bot x login_bot,0.2078416073344387,1,30,2,< 0.30
+scikit-learn/scikit-learn,3,False,ari_merge_small,4,platform_bot x core,0.07790848447923013,2,31,1,< 0.30
+scikit-learn/scikit-learn,3,False,ari_merge_small,5,platform_bot x effort_high,0.07015981628157661,2,31,1,< 0.30
+scikit-learn/scikit-learn,3,False,ari_drop_small,1,platform_bot,0.0,1,31,1,< 0.30
+scikit-learn/scikit-learn,3,False,ari_drop_small,2,login_bot,0.0,1,30,2,< 0.30
+scikit-learn/scikit-learn,3,False,ari_drop_small,3,platform_bot x login_bot,0.0,1,30,2,< 0.30
+scikit-learn/scikit-learn,3,False,ari_drop_small,4,core x activity_tier,0.0,1,11,21,< 0.30
+scikit-learn/scikit-learn,3,False,ari_drop_small,5,activity_tier x effort_high,0.0,1,11,21,< 0.30
+scikit-learn/scikit-learn,3,False,ari_raw,1,platform_bot,0.29238329238329236,1,31,1,< 0.30
+scikit-learn/scikit-learn,3,False,ari_raw,2,platform_bot x login_bot,0.2159723742126894,1,30,2,< 0.30
+scikit-learn/scikit-learn,3,False,ari_raw,3,login_bot,0.2078416073344387,1,30,2,< 0.30
+scikit-learn/scikit-learn,3,False,ari_raw,4,platform_bot x core,0.07790848447923013,2,31,1,< 0.30
+scikit-learn/scikit-learn,3,False,ari_raw,5,platform_bot x effort_high,0.07015981628157661,2,31,1,< 0.30
+scikit-learn/scikit-learn,4,False,ari_merge_small,1,core x activity_tier,0.17628095540467933,1,11,21,< 0.30
+scikit-learn/scikit-learn,4,False,ari_merge_small,2,login_bot x core x activity_tier,0.17628095540467933,1,11,21,< 0.30
+scikit-learn/scikit-learn,4,False,ari_merge_small,3,platform_bot x core x activity_tier,0.17628095540467933,1,11,21,< 0.30
+scikit-learn/scikit-learn,4,False,ari_merge_small,4,platform_bot x login_bot x core x activity_tier,0.17628095540467933,1,11,21,< 0.30
+scikit-learn/scikit-learn,4,False,ari_merge_small,5,platform_bot,0.1298101590559261,1,31,1,< 0.30
+scikit-learn/scikit-learn,4,False,ari_drop_small,1,platform_bot x core,0.030713890426120643,2,31,1,< 0.30
+scikit-learn/scikit-learn,4,False,ari_drop_small,2,core,0.028857402833744963,2,32,0,< 0.30
+scikit-learn/scikit-learn,4,False,ari_drop_small,3,login_bot x core,0.01345977363107984,2,30,2,< 0.30
+scikit-learn/scikit-learn,4,False,ari_drop_small,4,platform_bot x login_bot x core,0.01345977363107984,2,30,2,< 0.30
+scikit-learn/scikit-learn,4,False,ari_drop_small,5,login_bot,0.0,1,30,2,< 0.30
+scikit-learn/scikit-learn,4,False,ari_raw,1,platform_bot,0.1298101590559261,1,31,1,< 0.30
+scikit-learn/scikit-learn,4,False,ari_raw,2,platform_bot x core,0.09041042535581557,2,31,1,< 0.30
+scikit-learn/scikit-learn,4,False,ari_raw,3,platform_bot x login_bot,0.08283115124898875,1,30,2,< 0.30
+scikit-learn/scikit-learn,4,False,ari_raw,4,login_bot,0.07866059044977214,1,30,2,< 0.30
+scikit-learn/scikit-learn,4,False,ari_raw,5,platform_bot x login_bot x core,0.051240901943620416,2,30,2,< 0.30
+rust-lang/rust,2,True,ari_merge_small,1,login_bot,0.19821001952398093,1,208,4,< 0.30
+rust-lang/rust,2,True,ari_merge_small,2,platform_bot x login_bot,0.19821001952398093,1,208,4,< 0.30
+rust-lang/rust,2,True,ari_merge_small,3,login_bot x core,0.09048423408432571,2,208,4,< 0.30
+rust-lang/rust,2,True,ari_merge_small,4,platform_bot x login_bot x core,0.09048423408432571,2,208,4,< 0.30
+rust-lang/rust,2,True,ari_merge_small,5,platform_bot x core,0.07424307867921402,2,212,0,< 0.30
+rust-lang/rust,2,True,ari_drop_small,1,core,0.07424307867921402,2,212,0,< 0.30
+rust-lang/rust,2,True,ari_drop_small,2,platform_bot x core,0.07424307867921402,2,212,0,< 0.30
+rust-lang/rust,2,True,ari_drop_small,3,login_bot x core,0.06342188292090589,2,208,4,< 0.30
+rust-lang/rust,2,True,ari_drop_small,4,platform_bot x login_bot x core,0.06342188292090589,2,208,4,< 0.30
+rust-lang/rust,2,True,ari_drop_small,5,core x effort_high,0.03132767133159509,4,212,0,< 0.30
+rust-lang/rust,2,True,ari_raw,1,login_bot,0.19821001952398093,1,208,4,< 0.30
+rust-lang/rust,2,True,ari_raw,2,platform_bot x login_bot,0.19821001952398093,1,208,4,< 0.30
+rust-lang/rust,2,True,ari_raw,3,login_bot x core,0.09076967890919732,2,208,4,< 0.30
+rust-lang/rust,2,True,ari_raw,4,platform_bot x login_bot x core,0.09076967890919732,2,208,4,< 0.30
+rust-lang/rust,2,True,ari_raw,5,platform_bot x core,0.07424307867921402,2,212,0,< 0.30
+rust-lang/rust,3,True,ari_merge_small,1,login_bot x core,0.08068839865383123,2,208,4,< 0.30
+rust-lang/rust,3,True,ari_merge_small,2,platform_bot x login_bot x core,0.08068839865383123,2,208,4,< 0.30
+rust-lang/rust,3,True,ari_merge_small,3,login_bot x activity_tier,0.07522132822128984,3,208,4,< 0.30
+rust-lang/rust,3,True,ari_merge_small,4,platform_bot x login_bot x activity_tier,0.07522132822128984,3,208,4,< 0.30
+rust-lang/rust,3,True,ari_merge_small,5,core,0.07407102668995538,2,212,0,< 0.30
+rust-lang/rust,3,True,ari_drop_small,1,core,0.07407102668995538,2,212,0,< 0.30
+rust-lang/rust,3,True,ari_drop_small,2,platform_bot x core,0.07407102668995538,2,212,0,< 0.30
+rust-lang/rust,3,True,ari_drop_small,3,login_bot x activity_tier,0.06608697078098998,3,208,4,< 0.30
+rust-lang/rust,3,True,ari_drop_small,4,platform_bot x login_bot x activity_tier,0.06608697078098998,3,208,4,< 0.30
+rust-lang/rust,3,True,ari_drop_small,5,login_bot x core x activity_tier,0.06502949030105103,5,202,10,< 0.30
+rust-lang/rust,3,True,ari_raw,1,login_bot x core,0.08094810259891291,2,208,4,< 0.30
+rust-lang/rust,3,True,ari_raw,2,platform_bot x login_bot x core,0.08094810259891291,2,208,4,< 0.30
+rust-lang/rust,3,True,ari_raw,3,login_bot x activity_tier,0.07522132822128984,3,208,4,< 0.30
+rust-lang/rust,3,True,ari_raw,4,platform_bot x login_bot x activity_tier,0.07522132822128984,3,208,4,< 0.30
+rust-lang/rust,3,True,ari_raw,5,core,0.07407102668995538,2,212,0,< 0.30
+rust-lang/rust,4,True,ari_merge_small,1,login_bot x core,0.05631287405818153,2,208,4,< 0.30
+rust-lang/rust,4,True,ari_merge_small,2,platform_bot x login_bot x core,0.05631287405818153,2,208,4,< 0.30
+rust-lang/rust,4,True,ari_merge_small,3,login_bot x core x effort_high,0.050722693284676754,4,208,4,< 0.30
+rust-lang/rust,4,True,ari_merge_small,4,platform_bot x login_bot x core x effort_high,0.050722693284676754,4,208,4,< 0.30
+rust-lang/rust,4,True,ari_merge_small,5,platform_bot x core,0.049862537362206166,2,212,0,< 0.30
+rust-lang/rust,4,True,ari_drop_small,1,core,0.049862537362206166,2,212,0,< 0.30
+rust-lang/rust,4,True,ari_drop_small,2,platform_bot x core,0.049862537362206166,2,212,0,< 0.30
+rust-lang/rust,4,True,ari_drop_small,3,core x effort_high,0.0492614400122859,4,212,0,< 0.30
+rust-lang/rust,4,True,ari_drop_small,4,platform_bot x core x effort_high,0.0492614400122859,4,212,0,< 0.30
+rust-lang/rust,4,True,ari_drop_small,5,login_bot x core x effort_high,0.04405035439529395,4,208,4,< 0.30
+rust-lang/rust,4,True,ari_raw,1,login_bot x core,0.05655253383660772,2,208,4,< 0.30
+rust-lang/rust,4,True,ari_raw,2,platform_bot x login_bot x core,0.05655253383660772,2,208,4,< 0.30
+rust-lang/rust,4,True,ari_raw,3,login_bot x core x effort_high,0.050976493407232794,4,208,4,< 0.30
+rust-lang/rust,4,True,ari_raw,4,platform_bot x login_bot x core x effort_high,0.050976493407232794,4,208,4,< 0.30
+rust-lang/rust,4,True,ari_raw,5,platform_bot x core,0.049862537362206166,2,212,0,< 0.30
+all,2,True,ari_merge_small,1,login_bot,0.29220239918234625,2,797,0,< 0.30
+all,2,True,ari_merge_small,2,platform_bot x login_bot,0.29220239918234625,1,781,16,< 0.30
+all,2,True,ari_merge_small,3,platform_bot,0.15323165329672025,1,790,7,< 0.30
+all,2,True,ari_merge_small,4,login_bot x core,0.07379515510281018,3,792,5,< 0.30
+all,2,True,ari_merge_small,5,platform_bot x login_bot x core,0.07347925239575817,2,781,16,< 0.30
+all,2,True,ari_drop_small,1,login_bot,0.29220239918234625,2,797,0,< 0.30
+all,2,True,ari_drop_small,2,login_bot x core,0.05326323934616896,3,792,5,< 0.30
+all,2,True,ari_drop_small,3,platform_bot x core,0.03839721736939159,2,790,7,< 0.30
+all,2,True,ari_drop_small,4,login_bot x effort_high,0.03454416858795334,3,796,1,< 0.30
+all,2,True,ari_drop_small,5,core,0.03281795053613041,2,797,0,< 0.30
+all,2,True,ari_raw,1,platform_bot x login_bot,0.293089271360455,1,781,16,< 0.30
+all,2,True,ari_raw,2,login_bot,0.29220239918234625,2,797,0,< 0.30
+all,2,True,ari_raw,3,platform_bot,0.15323165329672025,1,790,7,< 0.30
+all,2,True,ari_raw,4,platform_bot x login_bot x core,0.07395925944803691,2,781,16,< 0.30
+all,2,True,ari_raw,5,login_bot x core,0.07379515510281018,3,792,5,< 0.30
+all,3,False,ari_merge_small,1,login_bot,0.17817238344577133,2,797,0,< 0.30
+all,3,False,ari_merge_small,2,platform_bot x login_bot,0.17817238344577133,1,781,16,< 0.30
+all,3,False,ari_merge_small,3,platform_bot,0.12109980805223013,1,790,7,< 0.30
+all,3,False,ari_merge_small,4,login_bot x effort_high,0.04543422198939972,3,796,1,< 0.30
+all,3,False,ari_merge_small,5,platform_bot x login_bot x effort_high,0.045346660770691244,2,781,16,< 0.30
+all,3,False,ari_drop_small,1,login_bot,0.17817238344577133,2,797,0,< 0.30
+all,3,False,ari_drop_small,2,login_bot x effort_high,0.046008592605053245,3,796,1,< 0.30
+all,3,False,ari_drop_small,3,login_bot x activity_tier,0.023649050621438863,4,795,2,< 0.30
+all,3,False,ari_drop_small,4,login_bot x core,0.020306062723668947,3,792,5,< 0.30
+all,3,False,ari_drop_small,5,login_bot x activity_tier x effort_high,0.012921606365220948,7,795,2,< 0.30
+all,3,False,ari_raw,1,platform_bot x login_bot,0.17901106367600925,1,781,16,< 0.30
+all,3,False,ari_raw,2,login_bot,0.17817238344577133,2,797,0,< 0.30
+all,3,False,ari_raw,3,platform_bot,0.12109980805223013,1,790,7,< 0.30
+all,3,False,ari_raw,4,platform_bot x login_bot x effort_high,0.045744591317465624,2,781,16,< 0.30
+all,3,False,ari_raw,5,login_bot x effort_high,0.04543422198939972,3,796,1,< 0.30
+all,4,True,ari_merge_small,1,login_bot x core,0.14099039520793263,3,792,5,< 0.30
+all,4,True,ari_merge_small,2,platform_bot x login_bot x core,0.14074939521946558,2,781,16,< 0.30
+all,4,True,ari_merge_small,3,platform_bot x core,0.13486070047308263,2,790,7,< 0.30
+all,4,True,ari_merge_small,4,core,0.10967788198771479,2,797,0,< 0.30
+all,4,True,ari_merge_small,5,platform_bot x login_bot,0.08188309712420876,1,781,16,< 0.30
+all,4,True,ari_drop_small,1,login_bot x core,0.1274389401951096,3,792,5,< 0.30
+all,4,True,ari_drop_small,2,platform_bot x core,0.11633117043203452,2,790,7,< 0.30
+all,4,True,ari_drop_small,3,core,0.10967788198771479,2,797,0,< 0.30
+all,4,True,ari_drop_small,4,platform_bot x login_bot x core,0.10857413093182068,2,781,16,< 0.30
+all,4,True,ari_drop_small,5,login_bot,0.08188309712420876,2,797,0,< 0.30
+all,4,True,ari_raw,1,platform_bot x login_bot x core,0.14112138319652331,2,781,16,< 0.30
+all,4,True,ari_raw,2,login_bot x core,0.14099039520793263,3,792,5,< 0.30
+all,4,True,ari_raw,3,platform_bot x core,0.13486070047308263,2,790,7,< 0.30
+all,4,True,ari_raw,4,core,0.10967788198771479,2,797,0,< 0.30
+all,4,True,ari_raw,5,platform_bot x login_bot,0.08220770790385919,1,781,16,< 0.30

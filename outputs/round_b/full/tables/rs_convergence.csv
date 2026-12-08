@@ -1,0 +1,11 @@
+unit,estimator,resamples,converged,unconverged,seconds_median_converged,seconds_median_unconverged,main_primary_converged
+pytorch/pytorch,random_slope,200,200,0,90.95,,True
+pytorch/pytorch,random_slope_logn,200,161,39,195.2,239.0,True
+home-assistant/core,random_slope,200,196,4,84.5,70.8,True
+home-assistant/core,random_slope_logn,200,132,68,151.35000000000002,166.0,True
+scikit-learn/scikit-learn,random_slope,200,195,5,9.0,25.1,True
+scikit-learn/scikit-learn,random_slope_logn,200,159,41,12.7,20.9,True
+rust-lang/rust,random_slope,200,200,0,97.85,,True
+rust-lang/rust,random_slope_logn,200,141,59,195.2,189.8,True
+all,random_slope,200,200,0,187.3,,True
+all,random_slope_logn,200,200,0,355.45,,True

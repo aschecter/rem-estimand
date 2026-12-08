@@ -1,0 +1,5 @@
+project rust-lang/rust
+actions after sessions/window: 113,122; burn-in 62,559
+choosers: 235 (platform bots 0, login-heuristic bots 4, core 80)
+modeled events: 45,641 (comments 39,030, reviews 6,611); skipped for < 2 alternatives: 0
+rows: 365,128; mean set size 8.00

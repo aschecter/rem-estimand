@@ -1,0 +1,4 @@
+task line 7: unit pytorch/pytorch spec E1 (job 50733711_7, node e2-13, 2026-12-02 11:23:15)
+export complete (skipped): /scratch/USER/ormr_out/export/pytorch__pytorch.python.csv
+complete (skipped): /scratch/USER/ormr_out/fits/pytorch__pytorch__E1.result.csv
+Rscript exit status 0 (2026-12-02 11:23:24)

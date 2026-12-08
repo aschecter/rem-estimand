@@ -1,0 +1,6 @@
+main: 1000/1000 complete, 0 partial, 0 missing; exhausted 0; unconverged {}; unstable mixture K {'K2': 144, 'K3': 427, 'K4': 241}
+boot_cheap: 450/450 complete, 0 partial, 0 missing; exhausted 0; unconverged {}; unstable mixture K {}
+boot_rs: 300/300 complete, 0 partial, 0 missing; exhausted 0; unconverged {}; unstable mixture K {}
+ALL COMPLETE
+
+

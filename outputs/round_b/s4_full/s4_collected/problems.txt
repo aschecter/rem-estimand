@@ -1,0 +1,2 @@
+s4: 400/400 complete, 0 partial, 0 exhausted, 0 missing, 0 unreadable; fits with an unconverged start {'int_nf_K4': 93, 'int_fr_K4': 93, 'int_nf_K2': 22, 'int_nf_K3': 64, 'int_fr_K2': 25, 'int_fr_K3': 63}
+ALL COMPLETE

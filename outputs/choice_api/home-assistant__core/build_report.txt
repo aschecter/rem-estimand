@@ -1,0 +1,5 @@
+project home-assistant/core
+actions after sessions/window: 129,633; burn-in 79,452
+choosers: 379 (platform bots 3, login-heuristic bots 4, core 42)
+modeled events: 33,219 (comments 20,117, reviews 13,102); skipped for < 2 alternatives: 0
+rows: 265,624; mean set size 8.00

@@ -1,0 +1,55 @@
+unit,version,K,stable,cls,actors,why,bots_named,humans,human_events,human_median_events,human_projects
+pytorch/pytorch,primary,2,True,1,8,any_bot events 0.963,"pytorch-bot[bot] (7877 ev), pytorchmergebot (9728 ev), facebook-github-bot (3571 ev), linux-foundation-easycla[bot] (393 ev)",4,829,107.0,
+pytorch/pytorch,primary,3,True,0,2,2 actors; any_bot events 0.995,pytorchmergebot (9728 ev),1,53,53.0,
+pytorch/pytorch,primary,3,True,2,5,any_bot events 0.947,"pytorch-bot[bot] (7877 ev), facebook-github-bot (3571 ev), linux-foundation-easycla[bot] (393 ev)",2,664,332.0,
+pytorch/pytorch,primary,4,False,0,4,4 actors; any_bot events 0.951,"pytorch-bot[bot] (7877 ev), facebook-github-bot (3571 ev), linux-foundation-easycla[bot] (393 ev)",1,612,612.0,
+pytorch/pytorch,primary,4,False,1,2,2 actors; any_bot events 0.995,pytorchmergebot (9728 ev),1,53,53.0,
+pytorch/pytorch,primary,4,False,2,17,any_bot events 0.528,github-actions[bot] (759 ev),16,678,23.0,
+pytorch/pytorch,chooser10,2,True,1,7,any_bot events 0.963,"pytorch-bot[bot] (7877 ev), pytorchmergebot (9728 ev), facebook-github-bot (3571 ev), linux-foundation-easycla[bot] (393 ev)",3,826,161.0,
+pytorch/pytorch,chooser10,3,True,0,2,2 actors; any_bot events 0.995,pytorchmergebot (9728 ev),1,53,53.0,
+pytorch/pytorch,chooser10,3,True,2,5,any_bot events 0.947,"pytorch-bot[bot] (7877 ev), facebook-github-bot (3571 ev), linux-foundation-easycla[bot] (393 ev)",2,664,332.0,
+pytorch/pytorch,chooser10,4,False,0,10,any_bot events 0.536,github-actions[bot] (759 ev),9,657,38.0,
+pytorch/pytorch,chooser10,4,False,2,4,4 actors; any_bot events 0.951,"pytorch-bot[bot] (7877 ev), facebook-github-bot (3571 ev), linux-foundation-easycla[bot] (393 ev)",1,612,612.0,
+pytorch/pytorch,chooser10,4,False,3,2,2 actors; any_bot events 0.995,pytorchmergebot (9728 ev),1,53,53.0,
+home-assistant/core,primary,2,False,1,41,any_bot events 0.680,"issue-triage-workflows[bot] (2228 ev), github-actions[bot] (341 ev)",39,1208,5.0,
+home-assistant/core,primary,3,True,1,1,1 actors; any_bot events 1.000,home-assistant[bot] (6681 ev),0,0,,
+home-assistant/core,primary,3,True,2,14,any_bot events 0.724,"issue-triage-workflows[bot] (2228 ev), github-actions[bot] (341 ev)",12,981,5.5,
+home-assistant/core,primary,4,True,0,3,3 actors; any_bot events 1.000,"issue-triage-workflows[bot] (2228 ev), github-actions[bot] (341 ev)",1,1,1.0,
+home-assistant/core,primary,4,True,2,1,1 actors; any_bot events 1.000,home-assistant[bot] (6681 ev),0,0,,
+home-assistant/core,nobots,3,True,1,2,2 actors,,2,918,459.0,
+home-assistant/core,nobots,4,True,0,1,1 actors,,1,917,917.0,
+home-assistant/core,chooser10,2,True,1,9,any_bot events 0.707,"issue-triage-workflows[bot] (2228 ev), github-actions[bot] (341 ev)",7,1066,13.0,
+home-assistant/core,chooser10,3,True,1,2,2 actors; any_bot events 1.000,"issue-triage-workflows[bot] (2228 ev), github-actions[bot] (341 ev)",0,0,,
+home-assistant/core,chooser10,3,True,2,1,1 actors; any_bot events 1.000,home-assistant[bot] (6681 ev),0,0,,
+home-assistant/core,chooser10,4,True,1,1,1 actors; any_bot events 1.000,home-assistant[bot] (6681 ev),0,0,,
+home-assistant/core,chooser10,4,True,3,2,2 actors; any_bot events 1.000,"issue-triage-workflows[bot] (2228 ev), github-actions[bot] (341 ev)",0,0,,
+scikit-learn/scikit-learn,primary,3,False,0,4,4 actors,,4,1208,290.5,
+scikit-learn/scikit-learn,primary,3,False,2,1,1 actors; |slope| 13.27; any_bot events 1.000,github-actions[bot] (524 ev),0,0,,
+scikit-learn/scikit-learn,primary,4,False,0,2,2 actors,,2,655,327.5,
+scikit-learn/scikit-learn,primary,4,False,2,1,1 actors; |slope| 14.83; any_bot events 1.000,github-actions[bot] (524 ev),0,0,,
+scikit-learn/scikit-learn,nobots,2,False,1,4,4 actors,,4,1208,290.5,
+scikit-learn/scikit-learn,nobots,3,False,1,2,2 actors,,2,655,327.5,
+scikit-learn/scikit-learn,nobots,4,False,2,1,1 actors,,1,545,545.0,
+scikit-learn/scikit-learn,nobots,4,False,3,3,3 actors,,3,663,36.0,
+scikit-learn/scikit-learn,chooser10,2,False,0,4,4 actors,github-actions[bot] (524 ev),3,1200,545.0,
+scikit-learn/scikit-learn,chooser10,3,False,0,3,3 actors,,3,1200,545.0,
+scikit-learn/scikit-learn,chooser10,3,False,2,1,1 actors; |slope| 16.40; any_bot events 1.000,github-actions[bot] (524 ev),0,0,,
+scikit-learn/scikit-learn,chooser10,4,False,1,2,2 actors,,2,655,327.5,
+scikit-learn/scikit-learn,chooser10,4,False,2,1,1 actors; |slope| 10.62; any_bot events 1.000,github-actions[bot] (524 ev),0,0,,
+rust-lang/rust,primary,2,True,0,13,any_bot events 0.503; any_bot_ext events 0.764,"bors (9718 ev), rustbot (3023 ev), rust-timer [manual list] (2821 ev), rust-log-analyzer [manual list] (3793 ev)",9,5982,504.0,
+rust-lang/rust,primary,3,True,0,6,any_bot events 0.655; any_bot_ext events 0.995,"bors (9718 ev), rustbot (3023 ev), rust-timer [manual list] (2821 ev), rust-log-analyzer [manual list] (3793 ev)",2,93,46.5,
+rust-lang/rust,primary,4,True,2,9,any_bot_ext events 0.536,"rustbot (3023 ev), rust-log-analyzer [manual list] (3793 ev)",7,5889,756.0,
+rust-lang/rust,primary,4,True,3,3,3 actors; any_bot events 0.774; any_bot_ext events 0.998,"bors (9718 ev), rust-timer [manual list] (2821 ev)",1,24,24.0,
+rust-lang/rust,chooser10,2,True,1,13,any_bot events 0.503; any_bot_ext events 0.764,"bors (9718 ev), rustbot (3023 ev), rust-timer [manual list] (2821 ev), rust-log-analyzer [manual list] (3793 ev)",9,5982,504.0,
+rust-lang/rust,chooser10,3,True,1,6,any_bot events 0.655; any_bot_ext events 0.995,"bors (9718 ev), rustbot (3023 ev), rust-timer [manual list] (2821 ev), rust-log-analyzer [manual list] (3793 ev)",2,93,46.5,
+rust-lang/rust,chooser10,4,True,0,9,any_bot_ext events 0.536,"rustbot (3023 ev), rust-log-analyzer [manual list] (3793 ev)",7,5889,756.0,
+rust-lang/rust,chooser10,4,True,2,3,3 actors; any_bot events 0.774; any_bot_ext events 0.998,"bors (9718 ev), rust-timer [manual list] (2821 ev)",1,24,24.0,
+all,primary,2,True,0,39,any_bot events 0.713; any_bot_ext events 0.826,"pytorch-bot[bot] (7877 ev), pytorchbot (347 ev), pytorchmergebot (9728 ev), facebook-github-bot (3571 ev), linux-foundation-easycla[bot] (393 ev), home-assistant[bot] (6681 ev), github-actions[bot] (524 ev), bors (9718 ev), rustbot (3023 ev), rust-timer [manual list] (2821 ev), rust-log-analyzer [manual list] (3793 ev)",28,10231,137.0,"{""pytorch/pytorch"": 18, ""rust-lang/rust"": 9, ""home-assistant/core"": 1}"
+all,primary,3,False,2,22,any_bot events 0.762; any_bot_ext events 0.883,"pytorch-bot[bot] (7877 ev), pytorchmergebot (9728 ev), facebook-github-bot (3571 ev), linux-foundation-easycla[bot] (393 ev), home-assistant[bot] (6681 ev), github-actions[bot] (524 ev), bors (9718 ev), rustbot (3023 ev), rust-timer [manual list] (2821 ev), rust-log-analyzer [manual list] (3793 ev)",12,6370,386.5,"{""pytorch/pytorch"": 6, ""rust-lang/rust"": 5, ""home-assistant/core"": 1}"
+all,primary,4,True,0,7,any_bot events 0.574,"issue-triage-workflows[bot] (2228 ev), github-actions[bot] (341 ev)",5,1906,282.0,"{""home-assistant/core"": 2, ""pytorch/pytorch"": 1, ""scikit-learn/scikit-learn"": 1, ""rust-lang/rust"": 1}"
+all,primary,4,True,1,18,any_bot events 0.804; any_bot_ext events 0.932,"pytorch-bot[bot] (7877 ev), pytorchmergebot (9728 ev), facebook-github-bot (3571 ev), linux-foundation-easycla[bot] (393 ev), home-assistant[bot] (6681 ev), github-actions[bot] (524 ev), bors (9718 ev), rustbot (3023 ev), rust-timer [manual list] (2821 ev), rust-log-analyzer [manual list] (3793 ev)",8,3522,112.5,"{""pytorch/pytorch"": 5, ""rust-lang/rust"": 3}"
+all,chooser10,2,True,1,38,any_bot events 0.713; any_bot_ext events 0.825,"pytorch-bot[bot] (7877 ev), pytorchbot (347 ev), pytorchmergebot (9728 ev), facebook-github-bot (3571 ev), linux-foundation-easycla[bot] (393 ev), home-assistant[bot] (6681 ev), github-actions[bot] (524 ev), bors (9718 ev), rustbot (3023 ev), rust-timer [manual list] (2821 ev), rust-log-analyzer [manual list] (3793 ev)",27,10249,143.0,"{""pytorch/pytorch"": 16, ""rust-lang/rust"": 10, ""home-assistant/core"": 1}"
+all,chooser10,3,True,0,21,any_bot events 0.762; any_bot_ext events 0.883,"pytorch-bot[bot] (7877 ev), pytorchmergebot (9728 ev), facebook-github-bot (3571 ev), linux-foundation-easycla[bot] (393 ev), home-assistant[bot] (6681 ev), github-actions[bot] (524 ev), bors (9718 ev), rustbot (3023 ev), rust-timer [manual list] (2821 ev), rust-log-analyzer [manual list] (3793 ev)",11,6367,612.0,"{""pytorch/pytorch"": 5, ""rust-lang/rust"": 5, ""home-assistant/core"": 1}"
+all,chooser10,3,True,2,19,any_bot events 0.526,"issue-triage-workflows[bot] (2228 ev), github-actions[bot] (341 ev)",17,2312,29.0,"{""home-assistant/core"": 7, ""rust-lang/rust"": 7, ""pytorch/pytorch"": 2, ""scikit-learn/scikit-learn"": 1}"
+all,chooser10,4,True,0,18,any_bot events 0.804; any_bot_ext events 0.932,"pytorch-bot[bot] (7877 ev), pytorchmergebot (9728 ev), facebook-github-bot (3571 ev), linux-foundation-easycla[bot] (393 ev), home-assistant[bot] (6681 ev), github-actions[bot] (524 ev), bors (9718 ev), rustbot (3023 ev), rust-timer [manual list] (2821 ev), rust-log-analyzer [manual list] (3793 ev)",8,3522,112.5,"{""pytorch/pytorch"": 5, ""rust-lang/rust"": 3}"
+all,chooser10,4,True,1,6,any_bot events 0.574,"issue-triage-workflows[bot] (2228 ev), github-actions[bot] (341 ev)",4,1905,450.5,"{""pytorch/pytorch"": 1, ""home-assistant/core"": 1, ""scikit-learn/scikit-learn"": 1, ""rust-lang/rust"": 1}"

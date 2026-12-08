@@ -1,0 +1,8 @@
+main 20
+main 0
+main 10
+main 23
+boot_cheap 16
+boot_rs 80
+boot_mix 80
+boot_mix 0

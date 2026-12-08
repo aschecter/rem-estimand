@@ -1,0 +1,67 @@
+task line 4: unit home-assistant/core spec E5 (job 50733711_4, node d4-8, 2026-12-02 11:23:17)
+export home-assistant/core: rows 265096, strata 33137, targets 14061, dropped sets 82, 7.8 MB, md5 6fdabc3fdbb6ae4f88bf14e2cff7b0a3, 9.7 s -> /scratch/USER/ormr_out/export/home-assistant__core.csv.gz
+start home-assistant__core E5 quick=FALSE attempt 1  (2026-12-02 11:23:33, pid 567119, host d4-8)
+R R version 4.4.2 (2024-10-31) | survival 3.8.13 | coxme 2.2.22 | bdsmatrix 1.3.7
+read 265096 rows x 13 columns from /scratch/USER/ormr_out/export/home-assistant__core.csv.gz (1.9 s)
+checked: 265096 rows, 33137 strata, 14061 targets, 8 rows and one chosen row per stratum
+coxph: 6 iterations, loglik -28638.321196 (Python -28638.321196), max |beta - Python| = 2.16e-13, 3.0 s
+COXPH CHECK PASSED (max |diff| 2.16e-13 <= 1e-04)
+coxme (default): fitted in 6617.2 s; checkpoint /scratch/USER/ormr_out/fits/home-assistant__core__E5.coxme.rds
+---- print(coxme fit)
+Cox mixed-effects model fit by maximum likelihood
+  Data: d
+  events, n = 33137, 265096
+  Iterations= 26 162 
+                    NULL Integrated   Fitted
+Log-likelihood -68906.45   -28330.1 -25556.2
+
+                    Chisq      df p      AIC      BIC
+Integrated loglik 81152.7   10.00 0 81132.70 81048.62
+ Penalized loglik 86700.5 2580.86 0 81538.78 59837.86
+
+Model:  f_me 
+Fixed coefficients
+                    coef exp(coef)    se(coef)       z       p
+prior_edge     0.8423718 2.3218675 0.010506940   80.17 0.0e+00
+popularity     0.9890811 2.6887627 0.048344761   20.46 0.0e+00
+popularity_sq  0.2771152 1.3193183 0.008397938   33.00 0.0e+00
+four_cycle     0.1114407 1.1178875 0.014548506    7.66 1.9e-14
+target_age    -1.7058034 0.1816264 0.012514945 -136.30 0.0e+00
+response       0.1543662 1.1669181 0.014239086   10.84 0.0e+00
+is_pr         -0.9601838 0.3828225 0.028014580  -34.27 0.0e+00
+own_target     0.6654315 1.9453298 0.050431036   13.19 0.0e+00
+out_in        -1.6081094 0.2002659 0.054406886  -29.56 0.0e+00
+
+Random effects
+ Group    Variable  Std Dev   Variance 
+ target_f Intercept 0.5338026 0.2849452
+---- components of the coxme object
+List of 20
+ $ coefficients    : Named num [1:9] 0.842 0.989 0.277 0.111 -1.706 ...
+ $ frail           :List of 1
+ $ penalty         : num 1250
+ $ loglik          : Named num [1:3] -68906 -28330 -26806
+ $ variance        :Formal class 'bdsmatrix' [package "bdsmatrix"] with 6 slots
+ $ df              : num [1:2] 10 2581
+ $ hmat            :Formal class 'gchol.bdsmatrix' [package "bdsmatrix"] with 6 slots
+ $ iter            : num [1:2] 26 162
+ $ control         :List of 12
+ $ u               : num [1:14070] 2.38e-05 1.94e-05 2.29e-05 1.99e-05 4.39e-06 ...
+ $ means           : num [1:9] 4.03e-14 2.97e-15 1.00 -6.31e-14 1.40e-15 ...
+ $ scale           : num [1:9] 0.734 0.8 0.959 0.796 0.797 ...
+ $ linear.predictor: num [1:265096] -1.38 -0.959 -1.895 -0.8 0.296 ...
+ $ vcoef           :List of 1
+ $ n               : num [1:2] 33137 265096
+ $ terms           :Classes 'terms', 'formula'  language Surv(time1, chosen) ~ prior_edge + popularity + popularity_sq + four_cycle +      target_age + response + is_pr +| __truncated__
+ $ formulaList     :List of 2
+ $ y               : 'Surv' num [1:265096, 1:2] 1  1+ 1+ 1+ 1+ 1+ 1+ 1+ 1  1+ ...
+ $ call            : language coxme(formula = f_me, data = d, ties = "breslow")
+ $ ties            : chr "breslow"
+----
+recomputed PPL -26805.815138 vs coxme loglik[3] -26805.815138 (diff 1.75e-10); Laplace(diag) -28330.102618 vs loglik[2] -28330.102618 (diff 2.33e-10); null -68906.4544 vs loglik[1] -68906.4544
+coxme: sigma^2 0.28495 (sd 0.5338), integrated -28330.1026, penalized -26805.8151, plain -28638.3212, LR 616.437; iter 26 162
+inner convergence: max|grad beta| 7.25e-06, max|grad b| 1.09e-03, Newton step left on beta 1.55e-05, PPL gain left 6.72e-06
+profile: sigma^2 x 0.5 -> integrated -28378.6188 (estimate -28330.1026)
+profile: sigma^2 x 2 -> integrated -28420.5892 (estimate -28330.1026)
+complete /scratch/USER/ormr_out/fits/home-assistant__core__E5.result.csv  (6965.2 s this run)
+Rscript exit status 0 (2026-12-02 13:19:38)

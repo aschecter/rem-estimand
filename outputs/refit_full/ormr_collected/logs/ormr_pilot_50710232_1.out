@@ -1,0 +1,66 @@
+task line 1: unit scikit-learn/scikit-learn spec E1 (job 50710232_1, node c5-16, 2026-12-01 14:08:37)
+export complete (skipped): /scratch/USER/ormr_out/export/scikit-learn__scikit-learn.python.csv
+start scikit-learn__scikit-learn E1 quick=FALSE attempt 1  (2026-12-01 14:08:43, pid 404588, host c5-16)
+R R version 4.4.2 (2024-10-31) | survival 3.8.13 | coxme 2.2.22 | bdsmatrix 1.3.7
+read 37152 rows x 13 columns from /scratch/USER/ormr_out/export/scikit-learn__scikit-learn.csv.gz (0.2 s)
+checked: 37152 rows, 4644 strata, 3158 targets, 8 rows and one chosen row per stratum
+coxph: 5 iterations, loglik -3050.340542 (Python -3050.340542), max |beta - Python| = 1.41e-10, 0.3 s
+COXPH CHECK PASSED (max |diff| 1.41e-10 <= 1e-04)
+coxme (default): fitted in 138.4 s; checkpoint /scratch/USER/ormr_out/fits/scikit-learn__scikit-learn__E1.coxme.rds
+---- print(coxme fit)
+Cox mixed-effects model fit by maximum likelihood
+  Data: d
+  events, n = 4644, 37152
+  Iterations= 25 164 
+                    NULL Integrated    Fitted
+Log-likelihood -9656.927  -2751.124 -1623.678
+
+                    Chisq     df p      AIC      BIC
+Integrated loglik 13811.6   9.00 0 13793.60 13735.61
+ Penalized loglik 16066.5 995.14 0 14076.22  7664.21
+
+Model:  f_me 
+Fixed coefficients
+                     coef exp(coef)   se(coef)      z       p
+prior_edge     0.61345062 1.8467930 0.03433690  17.87 0.0e+00
+popularity     0.04528361 1.0463246 0.14335589   0.32 7.5e-01
+popularity_sq  0.02077192 1.0209892 0.04178708   0.50 6.2e-01
+four_cycle    -0.67758901 0.5078399 0.10582075  -6.40 1.5e-10
+target_age    -2.01538248 0.1332694 0.05061301 -39.82 0.0e+00
+response       0.05151073 1.0528605 0.02570732   2.00 4.5e-02
+is_pr          0.44573265 1.5616339 0.11354589   3.93 8.7e-05
+own_target     0.77165072 2.1633344 0.15043453   5.13 2.9e-07
+
+Random effects
+ Group    Variable  Std Dev  Variance
+ target_f Intercept 1.488431 2.215426
+---- components of the coxme object
+List of 20
+ $ coefficients    : Named num [1:8] 0.6135 0.0453 0.0208 -0.6776 -2.0154 ...
+ $ frail           :List of 1
+ $ penalty         : num 408
+ $ loglik          : Named num [1:3] -9657 -2751 -2031
+ $ variance        :Formal class 'bdsmatrix' [package "bdsmatrix"] with 6 slots
+ $ df              : num [1:2] 9 995
+ $ hmat            :Formal class 'gchol.bdsmatrix' [package "bdsmatrix"] with 6 slots
+ $ iter            : num [1:2] 25 164
+ $ control         :List of 12
+ $ u               : num [1:3166] -5.99e-06 3.31e-07 7.63e-06 2.48e-06 2.75e-05 ...
+ $ means           : num [1:8] 1.49e-15 1.98e-14 1.00 -3.86e-15 3.99e-16 ...
+ $ scale           : num [1:8] 0.56 0.846 0.871 0.904 0.787 ...
+ $ linear.predictor: num [1:37152] 3.09 -0.533 -1.338 -0.75 1.811 ...
+ $ vcoef           :List of 1
+ $ n               : num [1:2] 4644 37152
+ $ terms           :Classes 'terms', 'formula'  language Surv(time1, chosen) ~ prior_edge + popularity + popularity_sq + four_cycle +      target_age + response + is_pr +| __truncated__
+ $ formulaList     :List of 2
+ $ y               : 'Surv' num [1:37152, 1:2] 1  1+ 1+ 1+ 1+ 1+ 1+ 1+ 1  1+ ...
+ $ call            : language coxme(formula = f_me, data = d, ties = "breslow")
+ $ ties            : chr "breslow"
+----
+recomputed PPL -2031.323749 vs coxme loglik[3] -2031.323749 (diff -5.68e-12); Laplace(diag) -2751.124392 vs loglik[2] -2751.124392 (diff -5.46e-12); null -9656.9265 vs loglik[1] -9656.9265
+coxme: sigma^2 2.21543 (sd 1.4884), integrated -2751.1244, penalized -2031.3237, plain -3050.3405, LR 598.432; iter 25 164
+inner convergence: max|grad beta| 6.24e-07, max|grad b| 8.68e-04, Newton step left on beta 2.55e-05, PPL gain left 1.50e-06
+profile: sigma^2 x 0.5 -> integrated -2773.0696 (estimate -2751.1244)
+profile: sigma^2 x 2 -> integrated -2773.8423 (estimate -2751.1244)
+complete /scratch/USER/ormr_out/fits/scikit-learn__scikit-learn__E1.result.csv  (156.5 s this run)
+Rscript exit status 0 (2026-12-01 14:11:19)

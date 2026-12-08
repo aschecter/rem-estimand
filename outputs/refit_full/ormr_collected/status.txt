@@ -1,0 +1,13 @@
+            pytorch/pytorch E1  complete           attempts 1  rds True  
+            pytorch/pytorch E5  complete           attempts 1  rds True  
+        home-assistant/core E1  complete           attempts 1  rds True  
+        home-assistant/core E5  complete           attempts 1  rds True  
+  scikit-learn/scikit-learn E1  complete           attempts 1  rds True  
+  scikit-learn/scikit-learn E5  complete           attempts 1  rds True  
+             rust-lang/rust E1  complete           attempts 1  rds True  
+             rust-lang/rust E5  complete           attempts 1  rds True  profile_not_max=TRUE
+                        all E1  complete           attempts 1  rds True  
+                        all E5  complete           attempts 1  rds True  
+fits: 10/10 complete, 0 failed, 0 exhausted, 0 killed_or_running, 0 missing, 0 unreadable
+exports present: 5/5 (pytorch__pytorch, home-assistant__core, scikit-learn__scikit-learn, rust-lang__rust, all)
+ALL COMPLETE

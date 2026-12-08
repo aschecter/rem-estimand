@@ -1,0 +1,16 @@
+unit,version,stable_K,unstable_K
+pytorch/pytorch,primary,"2,3",4
+pytorch/pytorch,nobots,3,"2,4"
+pytorch/pytorch,chooser10,"2,3",4
+home-assistant/core,primary,"3,4",2
+home-assistant/core,nobots,"2,3,4",none
+home-assistant/core,chooser10,"2,3,4",none
+scikit-learn/scikit-learn,primary,none,"2,3,4"
+scikit-learn/scikit-learn,nobots,none,"2,3,4"
+scikit-learn/scikit-learn,chooser10,none,"2,3,4"
+rust-lang/rust,primary,"2,3,4",none
+rust-lang/rust,nobots,2,"3,4"
+rust-lang/rust,chooser10,"2,3,4",none
+all,primary,"2,4",3
+all,nobots,4,"2,3"
+all,chooser10,"2,3,4",none

@@ -1,0 +1,2 @@
+# keep every file byte for byte (shell scripts need LF; result files are compared by content)
+* -text

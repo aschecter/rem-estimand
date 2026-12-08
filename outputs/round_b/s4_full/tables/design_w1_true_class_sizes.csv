@@ -1,0 +1,4 @@
+true_class,expected_events,expected_size_of_553,kept_size_mean,kept_size_min,kept_size_max
+0,40.0,414.75,396.08,364,419
+1,160.0,110.60000000000001,111.36,86,136
+2,640.0,27.650000000000002,27.21,18,40

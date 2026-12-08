@@ -1,0 +1,67 @@
+task line 6: unit rust-lang/rust spec E5 (job 50733711_6, node e2-13, 2026-12-02 11:23:15)
+export rust-lang/rust: rows 365128, strata 45641, targets 16099, dropped sets 0, 9.5 MB, md5 08bbac62ca91d6a7f370c6555bbeb1c6, 7.5 s -> /scratch/USER/ormr_out/export/rust-lang__rust.csv.gz
+start rust-lang__rust E5 quick=FALSE attempt 1  (2026-12-02 11:23:31, pid 2496795, host e2-13)
+R R version 4.4.2 (2024-10-31) | survival 3.8.13 | coxme 2.2.22 | bdsmatrix 1.3.7
+read 365128 rows x 13 columns from /scratch/USER/ormr_out/export/rust-lang__rust.csv.gz (1.2 s)
+checked: 365128 rows, 45641 strata, 16099 targets, 8 rows and one chosen row per stratum
+coxph: 7 iterations, loglik -19505.762974 (Python -19505.762974), max |beta - Python| = 3.13e-14, 2.1 s
+COXPH CHECK PASSED (max |diff| 3.13e-14 <= 1e-04)
+coxme (default): fitted in 5471.7 s; checkpoint /scratch/USER/ormr_out/fits/rust-lang__rust__E5.coxme.rds
+---- print(coxme fit)
+Cox mixed-effects model fit by maximum likelihood
+  Data: d
+  events, n = 45641, 365128
+  Iterations= 30 223 
+                    NULL Integrated    Fitted
+Log-likelihood -94907.79  -17403.04 -11913.56
+
+                     Chisq      df p      AIC      BIC
+Integrated loglik 155009.5   10.00 0 154989.5 154902.2
+ Penalized loglik 165988.5 4414.63 0 157159.2 118625.9
+
+Model:  f_me 
+Fixed coefficients
+                     coef  exp(coef)    se(coef)       z       p
+prior_edge     0.65230978 1.91997042 0.012010764   54.31 0.0e+00
+popularity    -0.44741199 0.63928048 0.082945380   -5.39 6.9e-08
+popularity_sq  0.27491582 1.31641985 0.020001080   13.75 0.0e+00
+four_cycle    -0.22626243 0.79750879 0.045284680   -5.00 5.8e-07
+target_age    -2.79265298 0.06125848 0.025124856 -111.15 0.0e+00
+response       0.07708108 1.08012965 0.009165257    8.41 0.0e+00
+is_pr          0.77778464 2.17664486 0.059253999   13.13 0.0e+00
+own_target     1.60430248 4.97438868 0.068084200   23.56 0.0e+00
+out_in        -0.16939709 0.84417362 0.069122267   -2.45 1.4e-02
+
+Random effects
+ Group    Variable  Std Dev  Variance
+ target_f Intercept 1.293283 1.672580
+---- components of the coxme object
+List of 20
+ $ coefficients    : Named num [1:9] 0.652 -0.447 0.275 -0.226 -2.793 ...
+ $ frail           :List of 1
+ $ penalty         : num 2064
+ $ loglik          : Named num [1:3] -94908 -17403 -13977
+ $ variance        :Formal class 'bdsmatrix' [package "bdsmatrix"] with 6 slots
+ $ df              : num [1:2] 10 4415
+ $ hmat            :Formal class 'gchol.bdsmatrix' [package "bdsmatrix"] with 6 slots
+ $ iter            : num [1:2] 30 223
+ $ control         :List of 12
+ $ u               : num [1:16108] 6.90e-05 -2.91e-05 -2.07e-05 -2.33e-05 -2.41e-05 ...
+ $ means           : num [1:9] 1.29e-14 2.30e-15 1.00 -2.34e-14 -4.42e-18 ...
+ $ scale           : num [1:9] 0.575 0.866 0.71 0.884 0.838 ...
+ $ linear.predictor: num [1:365128] 5.578 -0.904 -0.565 -1.091 -1.803 ...
+ $ vcoef           :List of 1
+ $ n               : num [1:2] 45641 365128
+ $ terms           :Classes 'terms', 'formula'  language Surv(time1, chosen) ~ prior_edge + popularity + popularity_sq + four_cycle +      target_age + response + is_pr +| __truncated__
+ $ formulaList     :List of 2
+ $ y               : 'Surv' num [1:365128, 1:2] 1  1+ 1+ 1+ 1+ 1+ 1+ 1+ 1  1+ ...
+ $ call            : language coxme(formula = f_me, data = d, ties = "breslow")
+ $ ties            : chr "breslow"
+----
+recomputed PPL -13977.083743 vs coxme loglik[3] -13977.083743 (diff 6.37e-11); Laplace(diag) -17403.035321 vs loglik[2] -17403.035321 (diff 6.91e-11); null -94907.7914 vs loglik[1] -94907.7914
+coxme: sigma^2 1.67258 (sd 1.2933), integrated -17403.0353, penalized -13977.0837, plain -19505.7630, LR 4205.455; iter 30 223
+inner convergence: max|grad beta| 4.79e-06, max|grad b| 1.44e-03, Newton step left on beta 5.26e-05, PPL gain left 2.02e-05
+profile: sigma^2 x 0.5 -> integrated -17665.8409 (estimate -17403.0353)
+profile: sigma^2 x 2 -> integrated -17395.8270 (estimate -17403.0353)
+complete /scratch/USER/ormr_out/fits/rust-lang__rust__E5.result.csv  (5933.0 s this run)
+Rscript exit status 0 (2026-12-02 13:02:24)

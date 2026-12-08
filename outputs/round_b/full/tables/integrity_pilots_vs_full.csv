@@ -1,0 +1,344 @@
+pilot,unit,version,piece,fields_compared,fields_only_in_pilot,fields_only_in_full,max_abs_diff,max_abs_diff_slopes,long_lists_differing
+pilot2,all,chooser10,random_slope,23,0,0,0.0,0.0,0
+pilot2,all,chooser10,random_slope_logn,29,0,0,0.0,0.0,0
+pilot2,all,chooser10,mixture,183,0,10,0.0,0.0,0
+pilot2,all,primary,pooled_E1,17,0,0,0.0,0.0,0
+pilot2,all,primary,pooled_E5,19,0,0,0.0,0.0,0
+pilot2,all,primary,capped,9,0,0,0.0,0.0,0
+pilot2,all,primary,subgroup,110,0,0,0.0,0.0,0
+pilot2,all,primary,two_stage,1621,0,0,0.0,0.0,0
+pilot2,all,primary,diag,76,0,18,0.0,0.0,0
+pilot2,all,primary,random_slope,23,0,0,0.0,0.0,0
+pilot2,all,primary,random_slope_logn,29,0,0,0.0,0.0,0
+pilot2,all,primary,mixture,183,0,10,0.0,0.0,0
+pilot2,pytorch/pytorch,primary,pooled_E1,17,0,0,0.0,0.0,0
+pilot2,pytorch/pytorch,primary,pooled_E5,19,0,0,0.0,0.0,0
+pilot2,pytorch/pytorch,primary,capped,9,0,0,0.0,0.0,0
+pilot2,pytorch/pytorch,primary,subgroup,110,0,0,0.0,0.0,0
+pilot2,pytorch/pytorch,primary,two_stage,733,0,0,0.0,0.0,0
+pilot2,pytorch/pytorch,primary,diag,76,0,18,0.0,0.0,0
+pilot2,pytorch/pytorch,primary,random_slope,23,0,0,0.0,0.0,0
+pilot2,pytorch/pytorch,primary,random_slope_logn,29,0,0,0.0,0.0,0
+pilot2,pytorch/pytorch,primary,mixture,183,0,10,0.0,0.0,0
+pilot2,scikit-learn/scikit-learn,primary,pooled_E1,17,0,0,0.0,0.0,0
+pilot2,scikit-learn/scikit-learn,primary,pooled_E5,19,0,0,0.0,0.0,0
+pilot2,scikit-learn/scikit-learn,primary,capped,9,0,0,0.0,0.0,0
+pilot2,scikit-learn/scikit-learn,primary,subgroup,86,0,0,0.0,0.0,0
+pilot2,scikit-learn/scikit-learn,primary,two_stage,136,0,0,0.0,0.0,0
+pilot2,scikit-learn/scikit-learn,primary,diag,76,0,18,0.0,0.0,0
+pilot2,scikit-learn/scikit-learn,primary,random_slope,23,0,0,0.0,0.0,0
+pilot2,scikit-learn/scikit-learn,primary,random_slope_logn,29,0,0,0.0,0.0,0
+pilot2,scikit-learn/scikit-learn,primary,mixture,462,0,72,0.0,0.0,0
+pilot1,all,chooser10,random_slope,13,4,10,0.28356121504318854,0.28356121504318854,0
+pilot1,all,chooser10,random_slope_logn,19,6,10,0.45594944034927143,0.45594944034927143,0
+pilot1,all,chooser10,mixture,166,20,27,6255.225291508803,2.9913751222023097,3
+pilot1,all,primary,pooled_E1,17,0,0,0.0,0.0,0
+pilot1,all,primary,pooled_E5,19,0,0,0.0,0.0,0
+pilot1,all,primary,capped,9,0,0,0.0,0.0,0
+pilot1,all,primary,subgroup,110,0,0,0.0,0.0,0
+pilot1,all,primary,two_stage,25,0,1596,0.0,0.0,0
+pilot1,all,primary,diag,76,0,18,0.0,0.0,0
+pilot1,all,primary,random_slope,13,4,10,0.30646815856758347,0.30646815856758347,0
+pilot1,all,primary,random_slope_logn,19,6,10,0.5449480662992948,0.5449480662992948,0
+pilot1,all,primary,mixture,166,20,27,6006.326870477336,3.8305099171794197,3
+pilot1,pytorch/pytorch,nobots,pooled_E1,17,0,0,0.0,0.0,0
+pilot1,pytorch/pytorch,nobots,pooled_E5,19,0,0,0.0,0.0,0
+pilot1,scikit-learn/scikit-learn,primary,pooled_E1,17,0,0,0.0,0.0,0
+pilot1,scikit-learn/scikit-learn,primary,pooled_E5,19,0,0,0.0,0.0,0
+pilot1,scikit-learn/scikit-learn,primary,capped,9,0,0,0.0,0.0,0
+pilot1,scikit-learn/scikit-learn,primary,subgroup,86,0,0,0.0,0.0,0
+pilot1,scikit-learn/scikit-learn,primary,two_stage,25,0,111,0.0,0.0,0
+pilot1,scikit-learn/scikit-learn,primary,diag,76,0,18,0.0,0.0,0
+pilot1,scikit-learn/scikit-learn,primary,random_slope,13,4,10,0.15087914225738125,0.15087914225738125,0
+pilot1,scikit-learn/scikit-learn,primary,random_slope_logn,19,6,10,0.19565881943674646,0.18851051221171655,0
+pilot1,scikit-learn/scikit-learn,primary,mixture,290,20,244,107.33394795217282,13.69386531790331,0
+pilot2,all,boot_cheap chunk 0 b 0,pooled_E1,17,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 0,pooled_E5,19,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 0,capped,9,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 0,subgroup,110,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 0,two_stage,25,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 1,pooled_E1,17,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 1,pooled_E5,19,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 1,capped,9,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 1,subgroup,110,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 1,two_stage,25,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 2,pooled_E1,17,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 2,pooled_E5,19,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 2,capped,9,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 2,subgroup,109,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 2,two_stage,25,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 3,pooled_E1,17,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 3,pooled_E5,19,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 3,capped,9,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 3,subgroup,110,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 3,two_stage,25,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 4,pooled_E1,17,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 4,pooled_E5,19,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 4,capped,9,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 4,subgroup,110,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 4,two_stage,25,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 5,pooled_E1,17,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 5,pooled_E5,19,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 5,capped,9,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 5,subgroup,109,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 5,two_stage,25,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 6,pooled_E1,17,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 6,pooled_E5,19,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 6,capped,9,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 6,subgroup,109,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 6,two_stage,25,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 7,pooled_E1,17,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 7,pooled_E5,19,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 7,capped,9,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 7,subgroup,109,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 7,two_stage,25,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 8,pooled_E1,17,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 8,pooled_E5,19,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 8,capped,9,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 8,subgroup,110,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 8,two_stage,25,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 9,pooled_E1,17,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 9,pooled_E5,19,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 9,capped,9,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 9,subgroup,110,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 9,two_stage,25,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 10,pooled_E1,17,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 10,pooled_E5,19,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 10,capped,9,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 10,subgroup,109,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 10,two_stage,25,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 11,pooled_E1,17,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 11,pooled_E5,19,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 11,capped,9,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 11,subgroup,110,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 11,two_stage,25,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 12,pooled_E1,17,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 12,pooled_E5,19,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 12,capped,9,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 12,subgroup,110,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 12,two_stage,25,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 13,pooled_E1,17,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 13,pooled_E5,19,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 13,capped,9,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 13,subgroup,109,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 13,two_stage,25,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 14,pooled_E1,17,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 14,pooled_E5,19,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 14,capped,9,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 14,subgroup,109,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 14,two_stage,25,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 15,pooled_E1,17,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 15,pooled_E5,19,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 15,capped,9,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 15,subgroup,110,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 15,two_stage,25,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 16,pooled_E1,17,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 16,pooled_E5,19,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 16,capped,9,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 16,subgroup,109,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 16,two_stage,25,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 17,pooled_E1,17,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 17,pooled_E5,19,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 17,capped,9,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 17,subgroup,109,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 17,two_stage,25,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 18,pooled_E1,17,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 18,pooled_E5,19,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 18,capped,9,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 18,subgroup,110,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 18,two_stage,25,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 19,pooled_E1,17,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 19,pooled_E5,19,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 19,capped,9,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 19,subgroup,110,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 19,two_stage,25,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 20,pooled_E1,17,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 20,pooled_E5,19,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 20,capped,9,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 20,subgroup,110,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 20,two_stage,25,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 21,pooled_E1,17,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 21,pooled_E5,19,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 21,capped,9,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 21,subgroup,110,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 21,two_stage,25,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 22,pooled_E1,17,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 22,pooled_E5,19,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 22,capped,9,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 22,subgroup,109,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 22,two_stage,25,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 23,pooled_E1,17,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 23,pooled_E5,19,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 23,capped,9,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 23,subgroup,110,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 23,two_stage,25,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 24,pooled_E1,17,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 24,pooled_E5,19,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 24,capped,9,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 24,subgroup,109,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 24,two_stage,25,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 25,pooled_E1,17,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 25,pooled_E5,19,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 25,capped,9,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 25,subgroup,110,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 25,two_stage,25,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 26,pooled_E1,17,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 26,pooled_E5,19,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 26,capped,9,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 26,subgroup,109,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 26,two_stage,25,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 27,pooled_E1,17,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 27,pooled_E5,19,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 27,capped,9,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 27,subgroup,110,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 27,two_stage,25,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 28,pooled_E1,17,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 28,pooled_E5,19,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 28,capped,9,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 28,subgroup,109,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 28,two_stage,25,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 29,pooled_E1,17,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 29,pooled_E5,19,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 29,capped,9,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 29,subgroup,110,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 29,two_stage,25,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 30,pooled_E1,17,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 30,pooled_E5,19,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 30,capped,9,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 30,subgroup,109,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 30,two_stage,25,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 31,pooled_E1,17,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 31,pooled_E5,19,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 31,capped,9,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 31,subgroup,110,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 31,two_stage,25,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 32,pooled_E1,17,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 32,pooled_E5,19,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 32,capped,9,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 32,subgroup,109,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 32,two_stage,25,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 33,pooled_E1,17,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 33,pooled_E5,19,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 33,capped,9,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 33,subgroup,110,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 33,two_stage,25,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 34,pooled_E1,17,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 34,pooled_E5,19,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 34,capped,9,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 34,subgroup,110,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 34,two_stage,25,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 35,pooled_E1,17,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 35,pooled_E5,19,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 35,capped,9,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 35,subgroup,110,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 35,two_stage,25,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 36,pooled_E1,17,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 36,pooled_E5,19,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 36,capped,9,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 36,subgroup,109,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 36,two_stage,25,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 37,pooled_E1,17,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 37,pooled_E5,19,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 37,capped,9,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 37,subgroup,109,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 37,two_stage,25,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 38,pooled_E1,17,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 38,pooled_E5,19,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 38,capped,9,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 38,subgroup,109,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 38,two_stage,25,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 39,pooled_E1,17,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 39,pooled_E5,19,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 39,capped,9,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 39,subgroup,110,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 39,two_stage,25,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 40,pooled_E1,17,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 40,pooled_E5,19,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 40,capped,9,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 40,subgroup,110,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 40,two_stage,25,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 41,pooled_E1,17,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 41,pooled_E5,19,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 41,capped,9,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 41,subgroup,109,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 41,two_stage,25,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 42,pooled_E1,17,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 42,pooled_E5,19,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 42,capped,9,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 42,subgroup,110,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 42,two_stage,25,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 43,pooled_E1,17,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 43,pooled_E5,19,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 43,capped,9,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 43,subgroup,110,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 43,two_stage,25,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 44,pooled_E1,17,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 44,pooled_E5,19,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 44,capped,9,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 44,subgroup,110,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 44,two_stage,25,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 45,pooled_E1,17,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 45,pooled_E5,19,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 45,capped,9,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 45,subgroup,110,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 45,two_stage,25,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 46,pooled_E1,17,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 46,pooled_E5,19,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 46,capped,9,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 46,subgroup,109,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 46,two_stage,25,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 47,pooled_E1,17,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 47,pooled_E5,19,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 47,capped,9,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 47,subgroup,110,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 47,two_stage,25,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 48,pooled_E1,17,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 48,pooled_E5,19,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 48,capped,9,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 48,subgroup,109,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 48,two_stage,25,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 49,pooled_E1,17,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 49,pooled_E5,19,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 49,capped,9,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 49,subgroup,110,0,0,0.0,0.0,0
+pilot2,all,boot_cheap chunk 0 b 49,two_stage,25,0,0,0.0,0.0,0
+pilot2,all,boot_mix chunk 0 b 0,mixture,108,0,33,4.656612873077393e-10,1.1194978277728751e-10,0
+pilot2,all,boot_mix chunk 0 b 1,mixture,108,0,33,5.808396963402629e-08,3.056551833857668e-08,0
+pilot2,all,boot_mix chunk 0 b 2,mixture,108,0,33,2.1827872842550278e-11,4.440892098500626e-16,0
+pilot2,all,boot_mix chunk 0 b 3,mixture,108,0,33,6.6182161972960785e-09,6.6182161972960785e-09,0
+pilot2,all,boot_mix chunk 0 b 4,mixture,108,0,33,2.2823209988587223e-10,2.2823209988587223e-10,0
+pilot2,all,boot_mix chunk 0 b 5,mixture,108,0,33,2.6477209758013487e-08,1.5660135077588677e-08,0
+pilot2,all,boot_mix chunk 0 b 6,mixture,108,0,33,4.3655745685100555e-11,6.38378239159465e-16,0
+pilot2,all,boot_mix chunk 0 b 7,mixture,108,0,33,7.322190498371128e-08,7.322190498371128e-08,0
+pilot2,all,boot_mix chunk 0 b 8,mixture,108,0,33,1.4551915228366852e-11,6.106226635438361e-16,0
+pilot2,all,boot_mix chunk 0 b 9,mixture,108,0,33,7.275957614183426e-12,4.6629367034256575e-15,0
+pilot2,pytorch/pytorch,boot_mix chunk 0 b 0,mixture,108,0,33,0.0,0.0,0
+pilot2,pytorch/pytorch,boot_mix chunk 0 b 1,mixture,108,0,33,0.0,0.0,0
+pilot2,pytorch/pytorch,boot_mix chunk 0 b 2,mixture,108,0,33,0.0,0.0,0
+pilot2,pytorch/pytorch,boot_mix chunk 0 b 3,mixture,108,0,33,0.0,0.0,0
+pilot2,pytorch/pytorch,boot_mix chunk 0 b 4,mixture,108,0,33,0.0,0.0,0
+pilot2,pytorch/pytorch,boot_mix chunk 0 b 5,mixture,108,0,33,0.0,0.0,0
+pilot2,pytorch/pytorch,boot_mix chunk 0 b 6,mixture,108,0,33,0.0,0.0,0
+pilot2,pytorch/pytorch,boot_mix chunk 0 b 7,mixture,108,0,33,0.0,0.0,0
+pilot2,pytorch/pytorch,boot_mix chunk 0 b 8,mixture,108,0,33,0.0,0.0,0
+pilot2,pytorch/pytorch,boot_mix chunk 0 b 9,mixture,108,0,33,0.0,0.0,0
+pilot2,all,boot_rs chunk 0 b 0,random_slope,23,0,0,2.1410651029896144e-13,2.1410651029896144e-13,0
+pilot2,all,boot_rs chunk 0 b 0,random_slope_logn,29,0,0,9.781064846947629e-14,9.781064846947629e-14,0
+pilot2,all,boot_rs chunk 0 b 1,random_slope,23,0,0,2.360778239562933e-12,2.360778239562933e-12,0
+pilot2,all,boot_rs chunk 0 b 1,random_slope_logn,29,0,0,1.0159650898344808e-12,1.0159650898344808e-12,0
+pilot2,all,boot_rs chunk 0 b 2,random_slope,23,0,0,4.424238753131249e-13,4.424238753131249e-13,0
+pilot2,all,boot_rs chunk 0 b 2,random_slope_logn,29,0,0,3.360645095540349e-13,3.360645095540349e-13,0
+pilot2,all,boot_rs chunk 0 b 3,random_slope,23,0,0,2.6662005936373134e-13,2.6662005936373134e-13,0
+pilot2,all,boot_rs chunk 0 b 3,random_slope_logn,29,0,0,3.040068197179835e-13,3.040068197179835e-13,0
+pilot2,all,boot_rs chunk 0 b 4,random_slope,23,0,0,1.2623513345744186e-12,1.2623513345744186e-12,0
+pilot2,all,boot_rs chunk 0 b 4,random_slope_logn,29,0,0,2.579325641960395e-13,2.579325641960395e-13,0
+pilot2,all,boot_rs chunk 0 b 5,random_slope,23,0,0,3.0098146197587994e-13,3.0098146197587994e-13,0
+pilot2,all,boot_rs chunk 0 b 5,random_slope_logn,29,0,0,8.959499808725013e-14,8.959499808725013e-14,0
+pilot2,all,boot_rs chunk 0 b 6,random_slope,23,0,0,7.771006060863783e-13,7.771006060863783e-13,0
+pilot2,all,boot_rs chunk 0 b 6,random_slope_logn,29,0,0,6.814271369393055e-13,6.814271369393055e-13,0
+pilot2,all,boot_rs chunk 0 b 7,random_slope,23,0,0,1.0658696147913815e-12,1.0658696147913815e-12,0
+pilot2,all,boot_rs chunk 0 b 7,random_slope_logn,29,0,0,3.760325384405405e-13,3.760325384405405e-13,0
+pilot2,all,boot_rs chunk 0 b 8,random_slope,23,0,0,1.1649570197391768e-12,1.1649570197391768e-12,0
+pilot2,all,boot_rs chunk 0 b 8,random_slope_logn,29,0,0,7.105427357601002e-13,7.105427357601002e-13,0
+pilot2,all,boot_rs chunk 0 b 9,random_slope,23,0,0,3.1569191705216326e-13,3.1569191705216326e-13,0
+pilot2,all,boot_rs chunk 0 b 9,random_slope_logn,29,0,0,2.9265478929119126e-13,2.9265478929119126e-13,0
