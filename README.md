@@ -2,11 +2,10 @@
 
 Replication package for
 
-> Schecter, A. *The Estimand Problem in Relational Event Models: Event Weighting, Actor
-> Heterogeneity, and a Workflow for Trace-Data Research.* Working paper, 2026.
+> Schecter, A. *The Estimand Problem in Relational Event Models: Information Weighting Under Actor
+> Heterogeneity.* Working paper, 2026.
 
-**Status: pre-submission.** The paper has not been submitted yet. Code, data and results may change
-until a tagged release says otherwise.
+**Status: working paper.** Code, data and results may change until a tagged release says otherwise.
 
 The paper shows that the coefficient of a pooled relational event model is a weighted average of
 actor-level slopes, with weights that grow with each actor's number of events. It defines five
@@ -19,7 +18,7 @@ This repository holds
 - the code for the simulations, the GitHub analysis, and every table and figure;
 - the choice data for the four projects (account names of people replaced by codes);
 - the collected results of every cluster run, from which all tables and figures are rebuilt;
-- an R script for the paper's workflow (`code/workflow_sketch.R`), for use on your own data.
+- an R script for the paper's reporting steps (`code/workflow_sketch.R`), for use on your own data.
 
 ## Reproduce the tables and figures
 
@@ -59,7 +58,8 @@ them. Each round's `collect.sh` gathers the task files into the layout under `ou
 | GitHub fits and actor bootstrap | `gh_fits.py` | `cluster/ormb` | `outputs/round_b/full` | `gh_results_tables.py` |
 | GitHub, target random-intercept refit (R, coxme) | `refit_export.py`, `refit_fit.R` | `cluster/ormr` | `outputs/refit_full` | `refit_results.py`, `refit_criterion.py` |
 | GitHub, follow-up laptop fits | `gh_g4_runs.py`, `gh_within_tier.py`, `gh_crosstab_fits.py` | none | `outputs/round_b/full/{g4,within_tier,crosstab}` | `gh_within_tier_collect.py` |
-| Appendix A numerical check | `phase1_numcheck.py` | none | `outputs/phase1` | |
+| GitHub, form of the prior-edge term (R) | `prior_edge_form_check.R` | none | `outputs/prior_edge_form_check` | `table_S13.md` (assembled by hand) |
+| Supplementary Appendix A numerical check | `phase1_numcheck.py` | none | `outputs/phase1` | |
 
 `mrem_core.py`, `mrem_continuous.py` and `mrem_intensity.py` are the mixture and random-slope
 estimators the scripts above call.
@@ -87,7 +87,7 @@ the build then uses real account names.
 
 ## Use the workflow on your own data
 
-`code/workflow_sketch.R` implements the paper's workflow (Section 6; Online Supplement S10) with
+`code/workflow_sketch.R` implements the paper's reporting steps (Section 6; Online Supplement S9) with
 the survival, data.table and RTMB packages. Input is one row per alternative per choice event with
 columns `set`, `chosen`, `actor` and one column per statistic; the file header gives the details.
 It computes the actor weights behind a pooled estimate, the capped-weight and activity-interacted
@@ -109,12 +109,28 @@ outputs/
   round_b/s4_full/    initiation-side simulation: task files and tables
   round_b/pilot*/     pilot task files (the GitHub tables check the full run against them)
   refit_full/         target random-intercept refit
-  tables_paper/       section tables; paper/ holds Tables 2-5 and S3-S12
+  tables_paper/       section tables; paper/ holds the paper's tables (see Table numbering)
+  prior_edge_form_check/  check on the form of the prior-edge term
   figures/            section figures; paper_v2/ holds Figures 1-6
 docs/                 data dictionary
 run_all.sh            rebuilds tables and figures from outputs/
 requirements.txt      Python packages and versions
 ```
+
+## Table numbering
+
+File names under `outputs/tables_paper/paper/` keep the numbering of an earlier draft. They map to
+the current manuscript as follows.
+
+| File | Manuscript |
+|---|---|
+| `table_2` to `table_5` | Tables 3 to 6 |
+| `table_S3` to `table_S9` | Tables S2 to S8 |
+| `table_S11`, `table_S12` | Tables S10, S11 |
+| `table_S13` | Table S12 |
+
+Tables 1, 2 and 7 of the manuscript are text tables and have no file here. The R code listed as
+Section S9 of the supplement is `code/workflow_sketch.R`.
 
 ## Notes on the code
 

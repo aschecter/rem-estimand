@@ -1,4 +1,4 @@
-# workflow_sketch.R -- R code for the four-step workflow (Section 6; Online Supplement S10).
+# workflow_sketch.R -- R code for the four-step workflow (Section 6; Online Supplement S9).
 #
 # Status. Steps 2, 3a and 3b (pooled conditional logits) reproduce the article's Python values on
 # scikit-learn and on the pooled unit. Step 3c (random slopes) was run on
@@ -19,7 +19,7 @@
 #
 #   Rscript workflow_sketch.R <long_csv> <out_csv> [<activity_column>]
 #
-# Step 1 (name the estimand) is not code. Write the claim down, find its row in Table 6, and put
+# Step 1 (name the estimand) is not code. Write the claim down, find its row in Table 7, and put
 # the estimand's name beside each coefficient table.
 
 suppressPackageStartupMessages({

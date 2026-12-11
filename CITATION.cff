@@ -10,7 +10,7 @@ license: MIT
 date-released: 2026-12-08
 preferred-citation:
   type: unpublished
-  title: "The Estimand Problem in Relational Event Models: Event Weighting, Actor Heterogeneity, and a Workflow for Trace-Data Research"
+  title: "The Estimand Problem in Relational Event Models: Information Weighting Under Actor Heterogeneity"
   authors:
     - family-names: Schecter
       given-names: Aaron
